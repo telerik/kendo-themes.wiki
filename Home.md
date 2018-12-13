@@ -4,6 +4,6 @@ The `kendo-themes` project is a monorepo which hosts the packages for all availa
 
 ## Up and Running
 
-* [[Swatches]]
 * [[Code Style Guidelines]]
 * [[Commit Message Guidelines]]
+* [[Swatches]]
