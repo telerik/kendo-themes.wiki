@@ -1,6 +1,3 @@
-
-## <a name="commit-message-guidelines"></a> Commit Message Guidelines
-
 We have precise rules over how our git commit messages are formatted.  This leads to **readable messages** that are easy to follow when looking through the project history. These commit messages also generate the project history.
 
 ### Commit Message Format
