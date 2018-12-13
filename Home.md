@@ -1,1 +1,7 @@
-Welcome to the kendo-themes wiki!
+## Welcome to the Kendo UI Themes Wiki!
+
+The `kendo-themes` project is a monorepo which hosts the packages for all available Kendo UI themes that are used across the Kendo UI suites. 
+
+## Up and Running
+* [[Swatches]]
+* [[Code Style]]
