@@ -1,5 +1,3 @@
-# Commit Message Guidelines
-
 This article lists guidelines for creating and formatting the commit messages in the `kendo-themes` repository.
 
 For more information, refer to the [guide on how to write good commit messages](https://chris.beams.io/posts/git-commit/).
