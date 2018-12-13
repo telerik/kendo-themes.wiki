@@ -12,15 +12,17 @@ To ensure the quality and consistency of the code when contributing to the `kend
 
 ## Include Visual Tests
 
-Whenever the styles of a component change, the build agent creates screenshots of the updated look and commits them to the repository. This allows changes to the styles to be visible directly in the Pull Request. The screenshots are created from the HTML pages inside the `tests/visual` directory.
+Whenever the styles of a component change, the build agent creates screenshots of the updated look and commits them to the repository. This approach allows the changes in the styles to become visible directly in the Pull Request. The screenshots are created from the HTML pages inside the `tests/visual` directory.
 
-Before changing the styles, make sure that the targeted markup exists in the test pages. If not, add it in a commit and push it. While you are fixing the issue, the build agent will submit the screenshot of the broken state. After pushing a fix, the build agent will push a display of the fixed state. This will allow reviewers to see how the theme was improved. Afterwards, all commits can be squashed into a single commit that adds the fix, test, and new screenshots.
+Before changing the styles, make sure that the targeted markup exists in the test pages. If not, add it in a commit and push it. While you are fixing the issue, the build agent will submit the screenshot of the broken state. After pushing a fix, the build agent will push a display of the fixed state which will enable reviewers to see the way in which the theme was improved. Afterwards, you can squash all commits into a single one that adds the fix, the test, and the new screenshots.
 
-For more information about the reasoning behind the process, [see this issue](https://github.com/telerik/kendo-theme-default/issues/720).
+* [More about the reasoning behind the process](https://github.com/telerik/kendo-theme-default/issues/720)
 
-### Wrap All Code in Modules
+## Wrap All Code in Modules
 
-All styles should be wrapped inside SASS module declarations, implemented by the `exports` mixin. For example, here is the `button/layout` module:
+Wrap all styles inside the SASS module declarations that are implemented by the `exports` mixin. 
+
+For example, the `button/layout` module:
 
 ```scss
 // scss/button/_layout.scss
@@ -31,7 +33,7 @@ All styles should be wrapped inside SASS module declarations, implemented by the
 }
 ```
 
-Module names should be unique inside a theme. If a module is included by several files, it will be added to the output CSS just once, from its first ocurrance. This allows us to list dependencies for different components, without worrying that they will be included multiple times in the output.
+Module names inside a theme have to be unique. If a module is included by several files, it will be added to the output CSS just once and from its first occurrence. This approach allows you to list dependencies for different components without worrying that they will be included multiple times in the output.
 
 For example, both the Slider and Grid components require the Button module:
 
@@ -43,33 +45,30 @@ For example, both the Slider and Grid components require the Button module:
 // dependencies
 @import "button";
 
-// slider styles
+// Slider styles
 @import "slider/layout";
 @import "slider/theme";
-
 
 // --- scss/grid.scss ---
 // dependencies
 @import "button";
 @import "dropdownlist";
 
-// grid styles
+// Grid styles
 @import "grid/layout";
 @import "grid/theme";
 ```
 
-No matter how the components are included in the customer code, the button styles will be imported first, before any slider or grid styles.
+No matter how the components are included in the customer code, the Button styles will be imported first before any of the styles for the Slider or the Grid.
 
-For more details, see the article [Managing dependencies in SASS](https://www.ofcodeandcolor.com/2017/01/28/managing-dependencies-in-sass/) and the [source of the `exports` mixin](packages/default/scss/mixins/core/_import-once.scss).
+* [Managing dependencies in SASS](https://www.ofcodeandcolor.com/2017/01/28/managing-dependencies-in-sass/)
+* [Source of the `exports` mixin](packages/default/scss/mixins/core/_import-once.scss)
 
 ## Split Layout from Theming Styles
 
-Each component directory has a minimum of `_layout.scss` and `_theme.scss`:
-
+Each component directory has a minimum of `_layout.scss` and `_theme.scss` files:
 - `_layout.scss` adds styles for the layout of the component. Don't use color variables in this file.
 - `_theme.scss` adds color to the layout and defines the states of the component.
-
-For example:
 
 ```scss
 // _layout.scss
@@ -90,26 +89,26 @@ For example:
 
 ## Avoid Using !important
 
-CSS rules that use the `!important` modifier are hard to maintain and very hard to override by customer code.
-Using `!important` styles should be avoided unless absolutely necessary, in favor of meaningful selectors, even if that means changes in rendering.
+CSS rules that use the `!important` modifier are hard to maintain and very hard to override by customer code. Avoid using `!important` styles unless absolutely necessary, in favor of meaningful selectors, even if that means changes in rendering.
 
-The exception for this rule are cases where overrides to a style can break the functionality of the component, and are easily overwritten. For example:
+Exceptions from this rule are allowed only in cases where overrides to a style can break the functionality of the component and are easily overwritten. 
 
-- The upload component uses `font: 200px monochrome` on a hidden `<input type=file>`. Changing this would break the upload functionality, but it is very easy for customers to add a rule `#my-container input { font-size: 20px; }` that breaks this.
-- The grid column autofitting columns measure text through a table that needs to have `table-layout: auto` and no column widths.
+For example:
+- The Upload component uses `font: 200px monochrome` on a hidden `<input type=file>`. Changing this setting will break the Upload functionality but it is very easy for users to add a `#my-container input { font-size: 20px; }` rule that handles this issue.
+- The auto-fit functionality of the Grid columns measures text through a table that needs to have `table-layout: auto` and no column widths.
 
-Every use of `!important` must be documented with an inline comment, describing why it exists.
+> Document each use of `!important` in an inline comment and describe why it is needed.
 
 ```scss
-// from upload/_layout.scss
+// from Upload/_layout.scss
 
-// font should not depend on outside styles, otherwise the upload may break
+// Font should not depend on outside styles. Otherwise, the Upload may break.
 font: 170px monospace !important; // sass-lint:disable-line no-important
 ```
 
 ## Reuse Identical Code
 
-It is very likely that the rules for a theme are not that different from another. You can reuse another theme by adding linking to it:
+It is very likely that the rules for a theme are not that different from each other. You can reuse another theme by linking to it.
 
 ```scss
 // --- packages/default/scss/button/_layout.scss (Default theme) ---
@@ -119,17 +118,14 @@ It is very likely that the rules for a theme are not that different from another
     }
 }
 
-
 // --- packages/material/scss/button/_layout.scss (Material theme) ---
-// reuse default theme
+// Reuse the Default theme.
 @import "~@progress/kendo-theme-default/scss/button/layout";
 ```
 
 ## Avoid Overrides in Derived Themes
 
-Try using variables to share code beween themes.
-
-For example:
+Try using variables to share code between themes.
 
 ```scss
 // BAD
@@ -141,13 +137,12 @@ For example:
     }
 }
 
-
 // --- packages/material/scss/button/_layout.scss (Material theme) ---
 
-// reuse default theme
+// Reuse the Default theme.
 @import "~@progress/kendo-theme-default/scss/button/layout";
 
-// override styles from the default theme
+// Override styles from the Default theme.
 @include exports("button/layout/material") {
     .k-button {
         border-radius: $input-border-radius;
@@ -155,7 +150,7 @@ For example:
 }
 ```
 
-This code will output two button rules for the Material theme. Instead, a variable that allows the button border radius to be changed can be used:
+This code will output two button rules for the Material theme. Instead, you can use a variable to change the radius of the button border .
 
 ```scss
 // GOOD
@@ -169,45 +164,44 @@ $button-border-radius: $border-radius !default;
     }
 }
 
-
 // Material theme, packages/material/scss/button/_layout.scss
 
-// change the default value of the button-border-radius variable
+// Change the default value of the button-border-radius variable.
 $button-border-radius: $input-border-radius !default;
 
-// reuse the default theme
+// Reuse the Default theme.
 @import "~@progress/kendo-theme-default/scss/button/layout";
 ```
 
-The new SASS variable acts as a public API of the theme, and allows the theme to be configured in the derived theme. This also gives customers more control over the theme.
+The new SASS variable acts as a public API of the theme, allows you to configure the theme in the derived theme, and also provides users with more control over the theme.
 
 ## Allow Overrides of Variables
 
-Variables should be declared with a `!default` specifier. This allows them to be overwritten by derived themes or customer code:
+Declare variables by using the `!default` specifier which will allow them to be overwritten by derived themes or customer code.
 
 ```scss
 $widget-boder-color: red !default;
 ```
 
-An exception to this rule is when a variable is used as an intermediate result when performing calculations, and its value should not be controllable by the consuming code. For example:
+Exceptions from this rule are allowed when a variable is used as an intermediate result when performing calculations and its value must not be controllable by the consuming code. 
 
 ```scss
-// public variable that can be overwritten
+// Public variable that can be overwritten.
 $icon-size: 24px !important;
 
-// variable for easier computation
+// Variable for an easier computation.
 $half-icon-size: $icon-size / 2;
 ```
 
 ## Use Consistent Variable Naming
 
-Use the following suffixes when naming variables, depending on their purpose:
+When you name variables and depending on their purpose, use the following suffixes:
 
-- for backgrounds, use `-bg`
-- for border colors, use `-border`
-- for text colors, use `-text`
+- `-bg` for backgrounds.
+- `-border` for border colors.
+- `-text` for text colors.
 
-When naming variables that are specific to a component, they should be prefixed with the component name, for example `$button-border` or `$grid-selected-text`.
+When you name variables that are specific to a component, prefix them with the component name&mdash;for example, `$button-border` or `$grid-selected-text`.
 
 Avoid specific property names when naming variables. For example, `$splitter-splitbar-width` may work fine for a horizontal splitter, but makes little sense in the vertical splitter, where the same variable will set the splitbar height. Consider the following subtitutions:
 
