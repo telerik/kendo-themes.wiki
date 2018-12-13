@@ -1,4 +1,22 @@
-We have precise rules over how our git commit messages are formatted.  This leads to **readable messages** that are easy to follow when looking through the project history. These commit messages also generate the project history.
+# Commit Message Guidelines
+
+This article lists guidelines for creating and formatting the commit messages in Kendo UI for Angular.
+
+## Table of Contents
+
+* [Overview](#overview)
+* [Formats](#formats)
+* [Header](#header)
+    * [Type](#type)
+    * [Scope](#scope)
+    * [Subject](#subject)
+* [Body](#body)
+* [Footer](#footer)
+* [See Also](#see-also)
+
+## Overview
+
+We follow some rules as to how our Git commit messages can be best formatted in such a way that they are more readable and easy to follow when going through the project history. Moreover, we use the Git commit messages to generate the change log.ed.  This leads to **readable messages** that are easy to follow when looking through the project history. These commit messages also generate the project history.
 
 ### Commit Message Format
 
