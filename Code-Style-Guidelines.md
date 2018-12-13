@@ -1,4 +1,4 @@
-To ensure the quality and consistency of the code, try to respect the following guidelines:
+To ensure the quality and consistency of the code when contributing to the `kendo-themes` repository, try to follow the guidelines that are listed in this article.
 
 *  [Whenever possible, include visual tests](#include-visual-tests)
 *  [Wrap all the code in modules](#wrap-all-code-in-modules)
@@ -10,8 +10,7 @@ To ensure the quality and consistency of the code, try to respect the following 
 *  [Use consistent variable naming](#use-consistent-variable-naming)
 *  [Document variables for public use](#documnt-variables-for-public-use)
 
-
-### Include Visual Tests
+## Include Visual Tests
 
 Whenever the styles of a component change, the build agent creates screenshots of the updated look and commits them to the repository. This allows changes to the styles to be visible directly in the Pull Request. The screenshots are created from the HTML pages inside the `tests/visual` directory.
 
@@ -63,7 +62,7 @@ No matter how the components are included in the customer code, the button style
 
 For more details, see the article [Managing dependencies in SASS](https://www.ofcodeandcolor.com/2017/01/28/managing-dependencies-in-sass/) and the [source of the `exports` mixin](packages/default/scss/mixins/core/_import-once.scss).
 
-### Split Layout from Theming Styles
+## Split Layout from Theming Styles
 
 Each component directory has a minimum of `_layout.scss` and `_theme.scss`:
 
@@ -89,7 +88,7 @@ For example:
 }
 ```
 
-### Avoid Using !important
+## Avoid Using !important
 
 CSS rules that use the `!important` modifier are hard to maintain and very hard to override by customer code.
 Using `!important` styles should be avoided unless absolutely necessary, in favor of meaningful selectors, even if that means changes in rendering.
@@ -108,7 +107,7 @@ Every use of `!important` must be documented with an inline comment, describing 
 font: 170px monospace !important; // sass-lint:disable-line no-important
 ```
 
-### Reuse Identical Code
+## Reuse Identical Code
 
 It is very likely that the rules for a theme are not that different from another. You can reuse another theme by adding linking to it:
 
@@ -126,7 +125,7 @@ It is very likely that the rules for a theme are not that different from another
 @import "~@progress/kendo-theme-default/scss/button/layout";
 ```
 
-### Avoid Overrides in Derived Themes
+## Avoid Overrides in Derived Themes
 
 Try using variables to share code beween themes.
 
@@ -182,7 +181,7 @@ $button-border-radius: $input-border-radius !default;
 
 The new SASS variable acts as a public API of the theme, and allows the theme to be configured in the derived theme. This also gives customers more control over the theme.
 
-### Allow Overrides of Variables
+## Allow Overrides of Variables
 
 Variables should be declared with a `!default` specifier. This allows them to be overwritten by derived themes or customer code:
 
@@ -200,7 +199,7 @@ $icon-size: 24px !important;
 $half-icon-size: $icon-size / 2;
 ```
 
-### Use Consistent Variable Naming
+## Use Consistent Variable Naming
 
 Use the following suffixes when naming variables, depending on their purpose:
 
@@ -215,7 +214,7 @@ Avoid specific property names when naming variables. For example, `$splitter-spl
 - `size` instead of `width` or `height`
 - `offset` instead of `margin-left`
 
-### Document Variables for Public Use
+## Document Variables for Public Use
 
 Adding a triple-slash comment above a variable marks it as a public variable and lists it in the customization help topic.
 
