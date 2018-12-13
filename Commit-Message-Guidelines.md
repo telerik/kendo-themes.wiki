@@ -1,6 +1,8 @@
 # Commit Message Guidelines
 
-This article lists guidelines for creating and formatting the commit messages in Kendo UI for Angular.
+This article lists guidelines for creating and formatting the commit messages in the `kendo-themes` repository.
+
+For more information, refer to the [guide on how to write good commit messages](https://chris.beams.io/posts/git-commit/).
 
 ## Table of Contents
 
@@ -12,15 +14,22 @@ This article lists guidelines for creating and formatting the commit messages in
     * [Subject](#subject)
 * [Body](#body)
 * [Footer](#footer)
-* [See Also](#see-also)
 
 ## Overview
 
-We follow some rules as to how our Git commit messages can be best formatted in such a way that they are more readable and easy to follow when going through the project history. Moreover, we use the Git commit messages to generate the change log.ed.  This leads to **readable messages** that are easy to follow when looking through the project history. These commit messages also generate the project history.
+We follow some rules as to how our Git commit messages can be best formatted in such a way that they are more readable and easy to follow when going through the project history. Moreover, we use the Git commit messages to generate the changelog.
 
-### Commit Message Format
+## Formats
 
-Each commit message consists of a **header**, a **body** and a **footer**.  The header has a special format that includes a **type**, a **scope** and a **subject**:
+> The length of each commit message should not exceed 50 characters. This allows for a greater readability on GitHub and for using various Git tools.
+
+Each commit message consists of a:
+
+* [(Mandatory) Header](#header)
+* [(Optional) Body](#body)
+* [(Optional) Footer](#footer)
+
+The following example demonstrates the regular pattern format of a commit message.
 
 ```
 <type>(<scope>): <subject>
@@ -30,38 +39,66 @@ Each commit message consists of a **header**, a **body** and a **footer**.  The 
 <footer>
 ```
 
-The **header** is mandatory and the **scope** of the header is optional.
+## Header
 
-The complete first line should be less than 50 characters.
+The header is mandatory to include in a commit message and follows a special pattern that contains:
+
+* [Type](#type)
+* [Scope](#scope)
+* [Subject](#subject)
 
 ### Type
 
-Must be one of the following:
+The type header is mandatory and has to be any of the following options:
 
-* **docs**: Documentation only changes
-* **feat**: A new feature. This will increment the theme version by 0.1
-* **fix**: A bug fix. This will increment the theme version by 0.0.1
-* **perf**: A code change that improves performance
-* **refactor**: A code change that improves the code maintainability or internal logic, without fixing a bug or implementing a feature
-* **style**: Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)
-* **test**: Adding missing tests cases or correcting existing tests
+* **chore**&mdash;A change that affects the build system or external dependencies. For example, `scopes: gulp, npm`.
+* **docs**&mdash;A change in the documentation only.
+* **feat**&mdash;A new feature.
+* **fix**&mdash;A bug fix.
+* **perf**&mdash;A change in the code for improving the performance.
+* **refactor**&mdash;A change in the code that neither fixes a bug nor adds a feature.
+* **style**&mdash;A change that does not affect the meaning of the code. For example, white-space, formatting, missing semi-colons, and other.
+* **test**&mdash;An addition of missing tests or a correction of existing tests.
 
-## Scope
+The following examples provide commit messages of the `docs` and `fix` types.
 
-The scope should be the name of the component affected.
+```
+docs: add content on data back from server, fix links
+```
+```
+fix: sync locked containers when height changes
+```
+
+### Scope
+
+The scope of the header is optional. It should be the name of the component which is affected, as perceived by someone who reads the changelog that was generated on the base of the commit messages.
 
 ### Subject
 
-The subject contains a succinct description of the change:
+The subject contains a succinct description of the change. When creating the subject:
 
-* use the imperative present tense: "change" not "changed" nor "changes"
-* don't capitalize the first letter
-* no dot (.) at the end
-* strive to limit the subject to 50 characters. The Github UI hides the rest of the info.
+* Use the Imperative Mood. For example, "change", and not "changed" or "changes".
+* Don't capitalize the first letter.
+* Don't put a period (`.`) at the end.
+* Try to limit the subject to 50 characters. GitHub hides the rest of the message.
 
-### Body
+## Body
 
-Just as in the **subject**, use the imperative, present tense: "change" not "changed" nor "changes".
-The body should include the motivation for the change and contrast this with previous behavior, any related issues or support ticket numbers.
+When creating the body:
 
-For more information, see this [guide on how to write good commit messages](https://chris.beams.io/posts/git-commit/).
+* Use the Imperative Mood. For example, "change", and not "changed" or "changes".
+* Include the motivation for the change and contrast this with the previous behavior.
+
+## Footer
+
+When creating the footer:
+
+* Include all the information about any **Breaking Changes**.
+* Reference the GitHub issues that this commit **Closes**.
+
+When implementing a **Breaking Change** commit message:
+
+* Start with `BREAKING CHANGE:`.
+* Follow the intro line with a space or two newlines. The rest of the commit message is then used to describe the change.
+
+For more details, refer to the [Github documentation](https://help.github.com/articles/closing-issues-using-keywords/).
