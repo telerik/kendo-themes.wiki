@@ -14,61 +14,59 @@ To ensure the quality and consistency of the code when contributing to the `kend
 
 Whenever the styles of a component change, the build agent creates screenshots of the updated look and commits them to the repository. This approach allows the changes in the styles to become visible directly in the Pull Request. The screenshots are created from the HTML pages inside the `tests/visual` directory.
 
-Before changing the styles, make sure that the targeted markup exists in the test pages. If not, add it in a commit and push it. While you are fixing the issue, the build agent will submit the screenshot of the broken state. After pushing a fix, the build agent will push a display of the fixed state which will enable reviewers to see the way in which the theme was improved. Afterwards, you can squash all commits into a single one that adds the fix, the test, and the new screenshots.
+* Before changing the styles, make sure that the targeted markup exists in the test pages. If not, add it in a commit and push it. 
 
-* [More about the reasoning behind the process](https://github.com/telerik/kendo-theme-default/issues/720)
+* While you are fixing the issue, the build agent will submit the screenshot of the broken state. After pushing a fix, the build agent will push a display of the fixed state which will enable reviewers to see the way in which the theme was improved. Afterwards, you can squash all commits into a single one that adds the fix, the test, and the new screenshots.
+
+[More about the reasoning behind the process](https://github.com/telerik/kendo-theme-default/issues/720)
 
 ## Wrap All Code in Modules
 
-Wrap all styles inside the SASS module declarations that are implemented by the `exports` mixin. 
+* Wrap all styles inside the SASS module declarations that are implemented by the `exports` mixin. For example, the `button/layout` module:
 
-For example, the `button/layout` module:
+  ```scss
+  // scss/button/_layout.scss
+  @include exports("button/layout") {
+      .k-button {
+          border-radius: $border-radius;
+      }
+  }
+  ```
 
-```scss
-// scss/button/_layout.scss
-@include exports("button/layout") {
-    .k-button {
-        border-radius: $border-radius;
-    }
-}
-```
+* Provide unique names for modules inside a theme. If a module is included by several files, it will be added to the output CSS just once and from its first occurrence. 
 
-Module names inside a theme have to be unique. If a module is included by several files, it will be added to the output CSS just once and from its first occurrence. This approach allows you to list dependencies for different components without worrying that they will be included multiple times in the output.
+  This approach allows you to list dependencies for different components without worrying that they will be included multiple times in the output. In the following example, both the Slider and Grid components require the Button module. No matter how the components are included in the customer code, the Button styles will be imported first before any of the styles for the Slider or the Grid.
 
-For example, both the Slider and Grid components require the Button module:
+  ```scss
+  // --- scss/button.scss ---
+  @import "button/layout";
 
-```scss
-// --- scss/button.scss ---
-@import "button/layout";
+  // --- scss/slider.scss ---
+  // dependencies
+  @import "button";
 
-// --- scss/slider.scss ---
-// dependencies
-@import "button";
+  // Slider styles
+  @import "slider/layout";
+  @import "slider/theme";
 
-// Slider styles
-@import "slider/layout";
-@import "slider/theme";
+  // --- scss/grid.scss ---
+  // dependencies
+  @import "button";
+  @import "dropdownlist";
 
-// --- scss/grid.scss ---
-// dependencies
-@import "button";
-@import "dropdownlist";
+  // Grid styles
+  @import "grid/layout";
+  @import "grid/theme";
+  ```
 
-// Grid styles
-@import "grid/layout";
-@import "grid/theme";
-```
-
-No matter how the components are included in the customer code, the Button styles will be imported first before any of the styles for the Slider or the Grid.
-
-* [Managing dependencies in SASS](https://www.ofcodeandcolor.com/2017/01/28/managing-dependencies-in-sass/)
-* [Source of the `exports` mixin](packages/default/scss/mixins/core/_import-once.scss)
+[Managing dependencies in SASS](https://www.ofcodeandcolor.com/2017/01/28/managing-dependencies-in-sass/)
+[Source of the `exports` mixin](packages/default/scss/mixins/core/_import-once.scss)
 
 ## Split Layout from Theming Styles
 
-Each component directory has a minimum of `_layout.scss` and `_theme.scss` files:
-- `_layout.scss` adds styles for the layout of the component. Don't use color variables in this file.
-- `_theme.scss` adds color to the layout and defines the states of the component.
+Each component directory contains as a minimum the `_layout.scss` and `_theme.scss` files:
+- `_layout.scss`&mdash;Adds styles for the layout of the component. Don't use color variables in this file.
+- `_theme.scss`&mdash;Adds color to the layout and defines the states of the component.
 
 ```scss
 // _layout.scss
@@ -87,24 +85,23 @@ Each component directory has a minimum of `_layout.scss` and `_theme.scss` files
 }
 ```
 
-## Avoid Using !important
+## Avoid Using `!important`
 
-CSS rules that use the `!important` modifier are hard to maintain and very hard to override by customer code. Avoid using `!important` styles unless absolutely necessary, in favor of meaningful selectors, even if that means changes in rendering.
+* Avoid using `!important` styles unless absolutely necessary, in favor of meaningful selectors, even if that means changes in rendering because CSS rules that use the `!important` modifier are hard to maintain and very hard to override by customer code. 
 
-Exceptions from this rule are allowed only in cases where overrides to a style can break the functionality of the component and are easily overwritten. 
+  Exceptions from this rule are acceptable only in cases where overrides of a style can break the functionality of the component and are easily overwritten. 
 
-For example:
-- The Upload component uses `font: 200px monochrome` on a hidden `<input type=file>`. Changing this setting will break the Upload functionality but it is very easy for users to add a `#my-container input { font-size: 20px; }` rule that handles this issue.
-- The auto-fit functionality of the Grid columns measures text through a table that needs to have `table-layout: auto` and no column widths.
+  For example:
+  - The Upload component uses `font: 200px monochrome` on a hidden `<input type=file>`. Changing this setting will break the Upload functionality but it is very easy for users to add a `#my-container input { font-size: 20px; }` rule that handles this issue.
+  - The auto-fit functionality of the Grid columns measures text through a table that needs to have `table-layout: auto` and no column widths.
 
-> Document each use of `!important` in an inline comment and describe why it is needed.
+* Document each use of `!important` in an inline comment and describe why it is needed.
 
-```scss
-// from Upload/_layout.scss
-
-// Font should not depend on outside styles. Otherwise, the Upload may break.
-font: 170px monospace !important; // sass-lint:disable-line no-important
-```
+  ```scss
+  // from Upload/_layout.scss
+  // Font should not depend on outside styles. Otherwise, the Upload may break.
+  font: 170px monospace !important; // sass-lint:disable-line no-important
+  ```
 
 ## Reuse Identical Code
 
@@ -125,11 +122,12 @@ It is very likely that the rules for a theme are not that different from each ot
 
 ## Avoid Overrides in Derived Themes
 
-Try using variables to share code between themes.
+Try using variables to share code between themes. 
+
+The following example will output two button rules for the Material theme. Instead, you can use a variable to change the radius of the button border.
 
 ```scss
-// BAD
-
+// NOT GOOD
 // --- packages/default/scss/button/_layout.scss (Default theme) ---
 @include exports("button/layout") {
     .k-button {
@@ -150,11 +148,10 @@ Try using variables to share code between themes.
 }
 ```
 
-This code will output two button rules for the Material theme. Instead, you can use a variable to change the radius of the button border .
+In the following example, the new SASS variable acts as a public API of the theme, allows you to configure the theme in the derived theme, and also provides users with more control over the theme.
 
 ```scss
 // GOOD
-
 // Default theme, packages/default/scss/button/_layout.scss
 $button-border-radius: $border-radius !default;
 
@@ -173,17 +170,11 @@ $button-border-radius: $input-border-radius !default;
 @import "~@progress/kendo-theme-default/scss/button/layout";
 ```
 
-The new SASS variable acts as a public API of the theme, allows you to configure the theme in the derived theme, and also provides users with more control over the theme.
-
 ## Allow Overrides of Variables
 
-Declare variables by using the `!default` specifier which will allow them to be overwritten by derived themes or customer code.
+Declare variables by using the `!default` specifier which will allow them to be overwritten by derived themes or customer code. For example, `$widget-boder-color: red !default;`.
 
-```scss
-$widget-boder-color: red !default;
-```
-
-Exceptions from this rule are allowed when a variable is used as an intermediate result when performing calculations and its value must not be controllable by the consuming code. 
+Exceptions from this rule are acceptable when a variable is used as an intermediate result when performing calculations and its value must not be controllable by the consuming code. 
 
 ```scss
 // Public variable that can be overwritten.
@@ -195,32 +186,32 @@ $half-icon-size: $icon-size / 2;
 
 ## Use Consistent Variable Naming
 
-When you name variables and depending on their purpose, use the following suffixes:
+* When you name variables and depending on their purpose, use the following suffixes:
+  - `-bg`&mdash;For backgrounds.
+  - `-border`&mdash;For border colors.
+  - `-text`&mdash;For text colors.
 
-- `-bg` for backgrounds.
-- `-border` for border colors.
-- `-text` for text colors.
+* When you name variables that are specific to a component, prefix them with the component name&mdash;for example, `$button-border` or `$grid-selected-text`.
 
-When you name variables that are specific to a component, prefix them with the component name&mdash;for example, `$button-border` or `$grid-selected-text`.
+* Avoid specific property names when naming variables. For example, `$splitter-splitbar-width` may work fine for a horizontal Splitter but makes little sense in the vertical Splitter where the same variable will set the height of the splitbar. 
 
-Avoid specific property names when naming variables. For example, `$splitter-splitbar-width` may work fine for a horizontal splitter, but makes little sense in the vertical splitter, where the same variable will set the splitbar height. Consider the following subtitutions:
-
-- `size` instead of `width` or `height`
-- `offset` instead of `margin-left`
+  Consider the following subtitutions:
+  - `size` instead of `width` or `height`
+  - `offset` instead of `margin-left`
 
 ## Document Variables for Public Use
 
-Adding a triple-slash comment above a variable marks it as a public variable and lists it in the customization help topic.
+* Adding a triple-slash comment above a variable marks it as a public variable and lists it in the customization help topic.
 
-```scss
-/// The background of alternating rows.
-$grid-alt-bg: fuchsia !default;
-```
+  ```scss
+  /// The background of alternating rows.
+  $grid-alt-bg: fuchsia !default;
+  ```
 
-To group variables under a same section, use the `@group` tag:
+* To group variables under the same section, use the `@group` tag.
 
-```scss
-/// The background of alternating rows.
-/// @group grid
-$grid-alt-bg: fuchsia !default;
-```
+  ```scss
+  /// The background of alternating rows.
+  /// @group grid
+  $grid-alt-bg: fuchsia !default;
+  ```
