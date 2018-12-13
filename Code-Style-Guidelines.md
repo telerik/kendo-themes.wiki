@@ -12,15 +12,18 @@ To ensure the quality and consistency of the code when contributing to the `kend
 
 ## Include Visual Tests
 
+[More about the reasoning behind the process](https://github.com/telerik/kendo-theme-default/issues/720)
+
 Whenever the styles of a component change, the build agent creates screenshots of the updated look and commits them to the repository. This approach allows the changes in the styles to become visible directly in the Pull Request. The screenshots are created from the HTML pages inside the `tests/visual` directory.
 
 * Before changing the styles, make sure that the targeted markup exists in the test pages. If not, add it in a commit and push it. 
 
 * While you are fixing the issue, the build agent will submit the screenshot of the broken state. After pushing a fix, the build agent will push a display of the fixed state which will enable reviewers to see the way in which the theme was improved. Afterwards, you can squash all commits into a single one that adds the fix, the test, and the new screenshots.
 
-[More about the reasoning behind the process](https://github.com/telerik/kendo-theme-default/issues/720)
-
 ## Wrap All Code in Modules
+
+[Managing dependencies in SASS](https://www.ofcodeandcolor.com/2017/01/28/managing-dependencies-in-sass/)<br />
+[Source of the `exports` mixin](packages/default/scss/mixins/core/_import-once.scss)
 
 * Wrap all styles inside the SASS module declarations that are implemented by the `exports` mixin. For example, the `button/layout` module:
 
@@ -58,9 +61,6 @@ Whenever the styles of a component change, the build agent creates screenshots o
   @import "grid/layout";
   @import "grid/theme";
   ```
-
-[Managing dependencies in SASS](https://www.ofcodeandcolor.com/2017/01/28/managing-dependencies-in-sass/)
-[Source of the `exports` mixin](packages/default/scss/mixins/core/_import-once.scss)
 
 ## Split Layout from Theming Styles
 
