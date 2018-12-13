@@ -2,7 +2,9 @@ With the introduction of Kendo UI Theme Tasks ([on NPM](https://www.npmjs.com/pa
 
 A swatch is a file that contains variables and as such, a swatch can customize a theme to look completely different. However, for the purpose of the current topics, we consider a swatch to be a file of variables which customizes colors.
 
-For each theme, place the swatch files in the respective `./scss/swatches` directory. To build all swatches, run `npm run swatches`.
+For each theme, place the swatch files in the respective `./scss/swatches` directory. 
+
+To build all swatches, run `npm run swatches`.
 
 The following example is from the Material theme.
 
