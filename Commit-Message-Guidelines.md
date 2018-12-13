@@ -1,7 +1,5 @@
 This article lists guidelines for creating and formatting the commit messages in the `kendo-themes` repository.
 
-For more information, refer to the [guide on how to write good commit messages](https://chris.beams.io/posts/git-commit/).
-
 ## Table of Contents
 
 * [Overview](#overview)
@@ -12,6 +10,7 @@ For more information, refer to the [guide on how to write good commit messages](
     * [Subject](#subject)
 * [Body](#body)
 * [Footer](#footer)
+* [See Also](#see-also)
 
 ## Overview
 
@@ -99,4 +98,7 @@ When implementing a **Breaking Change** commit message:
 * Start with `BREAKING CHANGE:`.
 * Follow the intro line with a space or two newlines. The rest of the commit message is then used to describe the change.
 
-For more details, refer to the [Github documentation](https://help.github.com/articles/closing-issues-using-keywords/).
+## See Also 
+
+* [GitHub Documentation](https://help.github.com/articles/closing-issues-using-keywords/)
+* [How to Write Good Commit Messages](https://chris.beams.io/posts/git-commit/)
