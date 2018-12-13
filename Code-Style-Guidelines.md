@@ -1,5 +1,3 @@
-## Coding Guidelines
-
 To ensure the quality and consistency of the code, try to respect the following guidelines:
 
 *  [Whenever possible, include visual tests](#include-visual-tests)
