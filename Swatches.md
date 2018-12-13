@@ -1,10 +1,10 @@
-With the introduction of theme-tasks ([npm](https://www.npmjs.com/package/@progress/kendo-theme-tasks), [repo](https://github.com/telerik/kendo-themes/tree/develop/packages/theme-tasks)), we added the possibility to create color variants of the themes, or as they are colloquially known -- swatches.
+With the introduction of Kendo UI Theme Tasks ([on NPM](https://www.npmjs.com/package/@progress/kendo-theme-tasks) and [on GitHub](https://github.com/telerik/kendo-themes/tree/develop/packages/theme-tasks)), you now have the option to create color variants of the themes (swatches).
 
-Note: generally speaking, a swatch is simply a file that contains variables. As such, a swatch may customize a theme to look completely different, but for the purpose of this documentation, we'll consider it's a variables file that customizes colors.
+A swatch is a file that contains variables and as such, a swatch can customize a theme to look completely different. However, for the purpose of the current topics, we consider a swatch to be a file of variables which customizes colors.
 
-For each theme swatch files must be placed in the respective `./scss/swatches` directory. To build all swatches, simply run `npm run swatches`.
+For each theme, place the swatch files in the respective `./scss/swatches` directory. To build all swatches, run `npm run swatches`.
 
-A quick example, taken from the current material theme:
+The following example is from the Material theme.
 
 ```scss
 // List all variables you want to customize
