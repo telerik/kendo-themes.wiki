@@ -3,7 +3,6 @@ This article demonstrates the workflow for the Kendo UI themes generation, manag
 ## In This Article
 
 * [The Procedure](#the-procedure)
-* [Cross-Suite Compatibility](#cross-suite-compatibility)
 * [Themes Development with Visual Tests](#themes-development-with-visual-tests)
 
 ## The Procedure
