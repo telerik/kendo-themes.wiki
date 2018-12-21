@@ -1,14 +1,16 @@
-To ensure the quality and consistency of the code when contributing to the `kendo-themes` repository, try to follow the guidelines that are listed in this article.
+To ensure the quality and consistency of the code when contributing to the `kendo-themes` repository, try to follow certain guidelines.
 
-*  [Whenever possible, include visual tests](#include-visual-tests)
-*  [Wrap all the code in modules](#wrap-all-code-in-modules)
-*  [Split layout styles from theming styles](#split-layout-from-themeing-styles)
-*  [Avoid using `!important`](#avoid-using-!important)
-*  [Reuse identical theming code](#reuse-identical-code)
-*  [Avoid overrides in derived themes](#avoid-override-in-derived-themes)
-*  [Allow overrides of variables](#allow-overrides-of-variables)
-*  [Use consistent variable naming](#use-consistent-variable-naming)
-*  [Document variables for public use](#documnt-variables-for-public-use)
+## In This Article 
+
+*  [Include Visual Tests](#include-visual-tests)
+*  [Wrap All Code in Modules](#wrap-all-code-in-modules)
+*  [Split Layout from Theming Styles](#split-layout-from-themeing-styles)
+*  [Avoid Using `!important`](#avoid-using-!important)
+*  [Reuse Identical Code](#reuse-identical-code)
+*  [Avoid Overrides in Derived Themes](#avoid-overrides-in-derived-themes)
+*  [Allow Overrides of Variables](#allow-overrides-of-variables)
+*  [Use Consistent Variable Naming](#use-consistent-variable-naming)
+*  [Document Variables for Public Use](#documnt-variables-for-public-use)
 
 ## Include Visual Tests
 
