@@ -1,6 +1,6 @@
 This article lists guidelines for creating and formatting the commit messages in the `kendo-themes` repository.
 
-## Table of Contents
+## In This Article
 
 * [Overview](#overview)
 * [Formats](#formats)
