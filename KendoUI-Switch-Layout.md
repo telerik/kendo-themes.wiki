@@ -396,3 +396,7 @@ $switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
 
 
 ### Code
+````
+$switch-label-display: inline !default;
+$switch-label-text-transform: capitalize !default;
+````
