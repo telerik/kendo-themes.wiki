@@ -162,23 +162,29 @@ $switch-container-padding-x: 3px !default;
 
 $switch-label-display: inline !default;
 $switch-label-outer-spacing: 8px !default;
-
 $switch-label-text-transform: capitalize !default;
 
 $switch-container-shadow: inset 0 0 0 1px rgba(black, .42) !default;
+$switch-container-hovered-shadow: inset 0 0 0 1px rgba(black, .87) !default;
 $switch-container-focused-shadow: inset 0 0 0 1px $accent !default;
 
 $switch-on-bg: white !default;
 $switch-on-text: $text-color !default;
+
+$switch-on-focused-bg: $switch-on-bg !default;
 
 $switch-on-hovered-bg: white !default;
 
 $switch-off-bg: white !default;
 $switch-off-text: $text-color !default;
 
+$switch-off-focused-bg: $switch-off-bg !default;
+
 $switch-off-hovered-bg: white !default;
 
 $switch-off-handle-bg: rgba(black, .38) !default;
+
+$switch-off-handle-hovered-bg:  rgba(black, .50) !default;
 ````
 
 ## Version 2
