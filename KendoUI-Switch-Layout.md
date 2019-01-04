@@ -290,7 +290,11 @@ $switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
 ### Code
 
 ````
+$switch-size: 6em !default;
+
 $switch-container-padding-x: 1px !default;
+
+$switch-handle-size: 3em !default;
 
 $switch-label-display: inline !default;
 $switch-label-text-transform: capitalize !default;
