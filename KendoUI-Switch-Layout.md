@@ -107,17 +107,17 @@ $switch-track-size: 1.8em !default;
 $switch-handle-size: 3em !default;
 $switch-handle-border-width: 0 !default;
 
-$switch-container-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15) !default;
+$switch-container-hovered-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15) !default;
 $switch-container-focused-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15), inset 0 0 0 3px rgba(0, 0, 0, .06) !default;
 
 $switch-on-handle-border: null !default;
-$switch-on-handle-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15) !default;
+$switch-on-handle-shadow: inset 0 0 0 1px $base-border !default;
 
 $switch-on-handle-hovered-border: null !default;
 
 $switch-off-focused-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15) !default;
 
-$switch-off-handle-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15) !default;
+$switch-off-handle-shadow: inset 0 0 0 1px $base-border !default;
 ````
 
 ## Version 4
