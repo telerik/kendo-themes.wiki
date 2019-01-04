@@ -31,9 +31,10 @@ $switch-on-border: $base-border !default;
 $switch-on-hovered-bg: $switch-on-bg !default;
 $switch-on-hovered-border: rgba(0,0,0,0.15) !default;
 
-$switch-on-handle-bg: darken( $accent, 5 ) !default;
+$switch-on-handle-bg: $accent !default;
 $switch-on-handle-border: $switch-on-handle-bg !default;
 
+$switch-on-handle-hovered-bg: shade( $accent ) !default;
 $switch-on-handle-hovered-border: $switch-on-handle-hovered-bg !default;
 
 $switch-off-border: $base-border !default;
