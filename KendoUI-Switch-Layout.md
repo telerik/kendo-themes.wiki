@@ -230,14 +230,12 @@ $switch-label-text-transform: capitalize !default;
 
 $switch-on-bg: $accent !default;
 
+$switch-on-focused-bg: lighten( $accent, 8) !default;
+
 $switch-on-hovered-bg: lighten( $accent, 8) !default;
 
 $switch-on-handle-bg: white !default;
 $switch-on-handle-shadow: null !default;
-
-$switch-off-bg: rgba(black, .38) !default;
-
-$switch-off-hovered-bg: rgba(black, .50) !default;
 
 $switch-off-handle-bg: white !default;
 ````
