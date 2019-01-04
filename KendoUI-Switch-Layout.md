@@ -22,6 +22,7 @@ $switch-container-padding-x: 2px !default;
 $switch-handle-size: 2.4em !default;
 
 $switch-container-shadow: null !default;
+$switch-container-hovered-shadow: null !default;
 $switch-container-focused-shadow: inset 0 0 0 2px rgba(0, 0, 0, .06) !default;
 
 $switch-on-bg: white !default;
