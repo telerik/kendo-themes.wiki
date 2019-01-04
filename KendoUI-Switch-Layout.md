@@ -2,6 +2,10 @@ With the new switch variables introduced in the latest release, the default styl
 
 The following article will demonstrate how the variables should be tweeked in order to achieve any of the predefined additional layouts of the switch component.
 
+*  [Default Theme](#default-theme)
+*  [Material Theme](#material-theme)
+*  [Bootstrap Theme](#bootstrap-theme)
+
 # Default Theme
 
 ### Layout
