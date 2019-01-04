@@ -377,6 +377,7 @@ $switch-off-handle-hovered-border: darken($button-bg, 8) !default;
 $switch-border-radius: 0 !default;
 
 $switch-handle-border-radius: 0 !default;
+$switch-handle-border-width: 1px !default;
 
 $switch-label-display: inline !default;
 $switch-label-text-transform: capitalize !default;
@@ -391,8 +392,10 @@ $switch-on-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
 $switch-on-hovered-bg: white !default;
 
 $switch-on-handle-bg: $accent !default;
+$switch-on-handle-border: $switch-on-handle-bg !default;
 
 $switch-on-handle-hovered-bg: darken($accent, 8) !default;
+$switch-on-handle-hovered-border: darken($switch-on-handle-hovered-bg, 2) !default;
 
 $switch-off-bg: white !default;
 $switch-off-text: $text-color !default;
@@ -402,8 +405,10 @@ $switch-off-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
 $switch-off-hovered-bg: white !default;
 
 $switch-off-handle-bg: $button-bg !default;
+$switch-off-handle-border: $switch-off-handle-bg !default;
 
 $switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
+$switch-off-handle-hovered-border: darken($switch-off-handle-hovered-bg, 2) !default;
 ````
 ## Version 5
 
