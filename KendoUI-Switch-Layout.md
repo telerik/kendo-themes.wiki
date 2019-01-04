@@ -45,8 +45,8 @@ $switch-off-hovered-border: rgba(0,0,0,0.15) !default;
 $switch-off-handle-bg: darken( white, 5 ) !default;
 $switch-off-handle-border: $base-border !default;
 
-$switch-off-handle-hovered-bg: shade( $switch-off-handle-bg ) !default;
-$switch-off-handle-hovered-border: shade( $switch-off-handle-border ) !default;
+$switch-off-handle-hovered-bg: darken( white, 7 ) !default;
+$switch-off-handle-hovered-border: rgba(0,0,0,0.15) !default;
 ````
 
 ## Version 2
