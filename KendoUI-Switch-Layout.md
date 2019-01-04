@@ -67,6 +67,7 @@ $switch-handle-size: 2.4em !default;
 $switch-handle-border-radius: 1px !default;
 
 $switch-container-shadow: null !default;
+$switch-container-hovered-shadow: null !default;
 $switch-container-focused-shadow: inset 0 0 0 2px rgba(0, 0, 0, .06) !default;
 
 $switch-on-bg: white !default;
@@ -74,18 +75,21 @@ $switch-on-text: $base-text !default;
 $switch-on-border: $base-border !default;
 
 $switch-on-hovered-bg: $switch-on-bg !default;
+$switch-on-hovered-border: rgba(0,0,0,0.15) !default;
 
 $switch-on-handle-bg: darken( $accent, 5 ) !default;
 $switch-on-handle-border: $switch-on-handle-bg !default;
 
+$switch-on-handle-hovered-bg: shade( $accent ) !default;
 $switch-on-handle-hovered-border: $switch-on-handle-hovered-bg !default;
+
 $switch-off-border: $base-border !default;
 
 $switch-off-handle-bg: darken( white, 5 ) !default;
 $switch-off-handle-border: $base-border !default;
 
-$switch-off-handle-hovered-bg: shade( $switch-off-handle-bg ) !default;
-$switch-off-handle-hovered-border: shade( $switch-off-handle-border ) !default;
+$switch-off-handle-hovered-bg: darken( white, 7 ) !default;
+$switch-off-handle-hovered-border: rgba(0,0,0,0.15) !default;
 ````
 
 ## Version 3
