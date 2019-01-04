@@ -131,7 +131,7 @@ $switch-off-handle-shadow: inset 0 0 0 1px $base-border !default;
 ````
 $switch-label-display: none !default;
 
-$switch-on-hovered-bg: darken( $switch-on-bg, 2 ) !default;
+$switch-on-hovered-bg: shade( $accent ) !default;
 
 $switch-on-handle-bg: white !default;
 
@@ -139,7 +139,7 @@ $switch-on-handle-hovered-bg: $switch-on-handle-bg !default;
 
 $switch-off-bg: darken( white, 5 ) !default;
 
-$switch-off-hovered-bg: darken( $switch-off-bg, 2 ) !default;
+$switch-off-hovered-bg: darken( white, 7 ) !default;
 ````
 
 # Material Theme
