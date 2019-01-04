@@ -208,8 +208,6 @@ $switch-on-hovered-bg: lighten( $accent, 8) !default;
 $switch-on-handle-bg: white !default;
 $switch-on-handle-shadow: null !default;
 
-$switch-off-hovered-bg: rgba(black, .5) !default;
-
 $switch-off-handle-bg: white !default;
 ````
 
