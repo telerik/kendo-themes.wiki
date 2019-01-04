@@ -30,7 +30,7 @@ $switch-on-text: $base-text !default;
 $switch-on-border: $base-border !default;
 
 $switch-on-hovered-bg: $switch-on-bg !default;
-$switch-on-hovered-border: rgba(0,0,0,0.15) !default;
+$switch-on-hovered-border: rgba(0, 0, 0, 0.15) !default;
 
 $switch-on-handle-bg: $accent !default;
 $switch-on-handle-border: $switch-on-handle-bg !default;
@@ -40,13 +40,13 @@ $switch-on-handle-hovered-border: $switch-on-handle-hovered-bg !default;
 
 $switch-off-border: $base-border !default;
 
-$switch-off-hovered-border: rgba(0,0,0,0.15) !default;
+$switch-off-hovered-border: rgba(0, 0, 0, 0.15) !default;
 
 $switch-off-handle-bg: darken( white, 5 ) !default;
 $switch-off-handle-border: $base-border !default;
 
 $switch-off-handle-hovered-bg: darken( white, 7 ) !default;
-$switch-off-handle-hovered-border: rgba(0,0,0,0.15) !default;
+$switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15) !default;
 ````
 
 ## Version 2
@@ -75,7 +75,7 @@ $switch-on-text: $base-text !default;
 $switch-on-border: $base-border !default;
 
 $switch-on-hovered-bg: $switch-on-bg !default;
-$switch-on-hovered-border: rgba(0,0,0,0.15) !default;
+$switch-on-hovered-border: rgba(0, 0, 0, 0.15) !default;
 
 $switch-on-handle-bg: darken( $accent, 5 ) !default;
 $switch-on-handle-border: $switch-on-handle-bg !default;
@@ -89,7 +89,7 @@ $switch-off-handle-bg: darken( white, 5 ) !default;
 $switch-off-handle-border: $base-border !default;
 
 $switch-off-handle-hovered-bg: darken( white, 7 ) !default;
-$switch-off-handle-hovered-border: rgba(0,0,0,0.15) !default;
+$switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15) !default;
 ````
 
 ## Version 3
@@ -184,7 +184,7 @@ $switch-off-hovered-bg: white !default;
 
 $switch-off-handle-bg: rgba(black, .38) !default;
 
-$switch-off-handle-hovered-bg:  rgba(black, .50) !default;
+$switch-off-handle-hovered-bg:  rgba(black, .5) !default;
 ````
 
 ## Version 2
@@ -203,12 +203,12 @@ $switch-on-bg: $accent !default;
 
 $switch-on-hovered-bg: lighten( $accent, 8) !default;
 
+$switch-on-hovered-bg: lighten( $accent, 8) !default;
+
 $switch-on-handle-bg: white !default;
 $switch-on-handle-shadow: null !default;
 
-$switch-off-bg: rgba(black, .38) !default;
-
-$switch-off-hovered-bg: rgba(black, .50) !default;
+$switch-off-hovered-bg: rgba(black, .5) !default;
 
 $switch-off-handle-bg: white !default;
 ````
