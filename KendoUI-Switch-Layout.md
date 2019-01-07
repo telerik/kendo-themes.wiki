@@ -19,38 +19,38 @@ The following article will demonstrate how the variables should be tweeked in or
 ![default-v1](https://user-images.githubusercontent.com/45764088/50648214-44bed400-0f83-11e9-8a42-bd479485a606.png)
 
 ### Code
-````
-$switch-container-border-width: 1px !default;
-$switch-container-padding-x: 2px !default;
+````scss
+$switch-container-border-width: 1px;
+$switch-container-padding-x: 2px;
 
-$switch-handle-size: 2.4em !default;
+$switch-handle-size: 2.4em;
 
-$switch-container-shadow: null !default;
-$switch-container-hovered-shadow: null !default;
-$switch-container-focused-shadow: inset 0 0 0 2px rgba(0, 0, 0, .06) !default;
+$switch-container-shadow: null;
+$switch-container-hovered-shadow: null;
+$switch-container-focused-shadow: inset 0 0 0 2px rgba(0, 0, 0, .06);
 
-$switch-on-bg: white !default;
-$switch-on-text: $base-text !default;
-$switch-on-border: $base-border !default;
+$switch-on-bg: white;
+$switch-on-text: $base-text;
+$switch-on-border: $base-border;
 
-$switch-on-hovered-bg: $switch-on-bg !default;
-$switch-on-hovered-border: rgba(0, 0, 0, 0.15) !default;
+$switch-on-hovered-bg: $switch-on-bg;
+$switch-on-hovered-border: rgba(0, 0, 0, 0.15);
 
-$switch-on-handle-bg: $accent !default;
-$switch-on-handle-border: $switch-on-handle-bg !default;
+$switch-on-handle-bg: $accent;
+$switch-on-handle-border: $switch-on-handle-bg;
 
-$switch-on-handle-hovered-bg: shade( $accent ) !default;
-$switch-on-handle-hovered-border: $switch-on-handle-hovered-bg !default;
+$switch-on-handle-hovered-bg: shade( $accent );
+$switch-on-handle-hovered-border: $switch-on-handle-hovered-bg;
 
-$switch-off-border: $base-border !default;
+$switch-off-border: $base-border;
 
-$switch-off-hovered-border: rgba(0, 0, 0, 0.15) !default;
+$switch-off-hovered-border: rgba(0, 0, 0, 0.15);
 
-$switch-off-handle-bg: darken( white, 5 ) !default;
-$switch-off-handle-border: $base-border !default;
+$switch-off-handle-bg: darken( white, 5 );
+$switch-off-handle-border: $base-border;
 
-$switch-off-handle-hovered-bg: darken( white, 7 ) !default;
-$switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15) !default;
+$switch-off-handle-hovered-bg: darken( white, 7 );
+$switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15);
 ````
 
 ## Version 2
@@ -61,39 +61,39 @@ $switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15) !default;
 
 
 ### Code
-````
-$switch-border-radius: 2px !default;
+````scss
+$switch-border-radius: 2px;
 
-$switch-container-border-width: 1px !default;
-$switch-container-padding-x: 2px !default;
+$switch-container-border-width: 1px;
+$switch-container-padding-x: 2px;
 
-$switch-handle-size: 2.4em !default;
-$switch-handle-border-radius: 1px !default;
+$switch-handle-size: 2.4em;
+$switch-handle-border-radius: 1px;
 
-$switch-container-shadow: null !default;
-$switch-container-hovered-shadow: null !default;
-$switch-container-focused-shadow: inset 0 0 0 2px rgba(0, 0, 0, .06) !default;
+$switch-container-shadow: null;
+$switch-container-hovered-shadow: null;
+$switch-container-focused-shadow: inset 0 0 0 2px rgba(0, 0, 0, .06);
 
-$switch-on-bg: white !default;
-$switch-on-text: $base-text !default;
-$switch-on-border: $base-border !default;
+$switch-on-bg: white;
+$switch-on-text: $base-text;
+$switch-on-border: $base-border;
 
-$switch-on-hovered-bg: $switch-on-bg !default;
-$switch-on-hovered-border: rgba(0, 0, 0, 0.15) !default;
+$switch-on-hovered-bg: $switch-on-bg;
+$switch-on-hovered-border: rgba(0, 0, 0, 0.15);
 
-$switch-on-handle-bg: darken( $accent, 5 ) !default;
-$switch-on-handle-border: $switch-on-handle-bg !default;
+$switch-on-handle-bg: darken( $accent, 5 );
+$switch-on-handle-border: $switch-on-handle-bg;
 
-$switch-on-handle-hovered-bg: shade( $accent ) !default;
-$switch-on-handle-hovered-border: $switch-on-handle-hovered-bg !default;
+$switch-on-handle-hovered-bg: shade( $accent );
+$switch-on-handle-hovered-border: $switch-on-handle-hovered-bg;
 
-$switch-off-border: $base-border !default;
+$switch-off-border: $base-border;
 
-$switch-off-handle-bg: darken( white, 5 ) !default;
-$switch-off-handle-border: $base-border !default;
+$switch-off-handle-bg: darken( white, 5 );
+$switch-off-handle-border: $base-border;
 
-$switch-off-handle-hovered-bg: darken( white, 7 ) !default;
-$switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15) !default;
+$switch-off-handle-hovered-bg: darken( white, 7 );
+$switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15);
 ````
 
 ## Version 3
@@ -105,23 +105,23 @@ $switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15) !default;
 
 ### Code
 
-````
-$switch-track-size: 1.8em !default;
+````scss
+$switch-track-size: 1.8em;
 
-$switch-handle-size: 3em !default;
-$switch-handle-border-width: 0 !default;
+$switch-handle-size: 3em;
+$switch-handle-border-width: 0;
 
-$switch-container-hovered-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15) !default;
-$switch-container-focused-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15), inset 0 0 0 3px rgba(0, 0, 0, .06) !default;
+$switch-container-hovered-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15);
+$switch-container-focused-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15), inset 0 0 0 3px rgba(0, 0, 0, .06);
 
-$switch-on-handle-border: null !default;
-$switch-on-handle-shadow: inset 0 0 0 1px $base-border !default;
+$switch-on-handle-border: null;
+$switch-on-handle-shadow: inset 0 0 0 1px $base-border;
 
-$switch-on-handle-hovered-border: null !default;
+$switch-on-handle-hovered-border: null;
 
-$switch-off-focused-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15) !default;
+$switch-off-focused-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15);
 
-$switch-off-handle-shadow: inset 0 0 0 1px $base-border !default;
+$switch-off-handle-shadow: inset 0 0 0 1px $base-border;
 ````
 
 ## Version 4
@@ -132,18 +132,18 @@ $switch-off-handle-shadow: inset 0 0 0 1px $base-border !default;
 
 
 ### Code
-````
-$switch-label-display: none !default;
+````scss
+$switch-label-display: none;
 
-$switch-on-hovered-bg: shade( $accent ) !default;
+$switch-on-hovered-bg: shade( $accent );
 
-$switch-on-handle-bg: white !default;
+$switch-on-handle-bg: white;
 
-$switch-on-handle-hovered-bg: $switch-on-handle-bg !default;
+$switch-on-handle-hovered-bg: $switch-on-handle-bg;
 
-$switch-off-bg: darken( white, 5 ) !default;
+$switch-off-bg: darken( white, 5 );
 
-$switch-off-hovered-bg: darken( white, 7 ) !default;
+$switch-off-hovered-bg: darken( white, 7 );
 ````
 
 # Material Theme
@@ -158,37 +158,37 @@ $switch-off-hovered-bg: darken( white, 7 ) !default;
 ![material-v1](https://user-images.githubusercontent.com/45764088/50648924-28239b80-0f85-11e9-914a-f31d5dfed781.png)
 
 ### Code
-````
-$switch-size: 6em !default;
+````scss
+$switch-size: 6em;
 
-$switch-track-size: 3em !default;
-$switch-container-padding-x: 3px !default;
+$switch-track-size: 3em;
+$switch-container-padding-x: 3px;
 
-$switch-label-display: inline !default;
-$switch-label-outer-spacing: 8px !default;
-$switch-label-text-transform: capitalize !default;
+$switch-label-display: inline;
+$switch-label-outer-spacing: 8px;
+$switch-label-text-transform: capitalize;
 
-$switch-container-shadow: inset 0 0 0 1px rgba(black, .42) !default;
-$switch-container-hovered-shadow: inset 0 0 0 1px rgba(black, .87) !default;
-$switch-container-focused-shadow: inset 0 0 0 1px $accent !default;
+$switch-container-shadow: inset 0 0 0 1px rgba(black, .42);
+$switch-container-hovered-shadow: inset 0 0 0 1px rgba(black, .87);
+$switch-container-focused-shadow: inset 0 0 0 1px $accent;
 
-$switch-on-bg: white !default;
-$switch-on-text: $text-color !default;
+$switch-on-bg: white;
+$switch-on-text: $text-color;
 
-$switch-on-focused-bg: $switch-on-bg !default;
+$switch-on-focused-bg: $switch-on-bg;
 
-$switch-on-hovered-bg: white !default;
+$switch-on-hovered-bg: white;
 
-$switch-off-bg: white !default;
-$switch-off-text: $text-color !default;
+$switch-off-bg: white;
+$switch-off-text: $text-color;
 
-$switch-off-focused-bg: $switch-off-bg !default;
+$switch-off-focused-bg: $switch-off-bg;
 
-$switch-off-hovered-bg: white !default;
+$switch-off-hovered-bg: white;
 
-$switch-off-handle-bg: rgba(black, .38) !default;
+$switch-off-handle-bg: rgba(black, .38);
 
-$switch-off-handle-hovered-bg:  rgba(black, .5) !default;
+$switch-off-handle-hovered-bg:  rgba(black, .5);
 ````
 
 ## Version 2
@@ -197,22 +197,22 @@ $switch-off-handle-hovered-bg:  rgba(black, .5) !default;
 ![material-v2](https://user-images.githubusercontent.com/45764088/50648927-2954c880-0f85-11e9-8765-9fd5484a6ccf.png)
 
 ### Code
-````
-$switch-size: 6em !default;
+````scss
+$switch-size: 6em;
 
-$switch-track-size: 3em !default;
-$switch-container-padding-x: 2px !default;
+$switch-track-size: 3em;
+$switch-container-padding-x: 2px;
 
-$switch-on-bg: $accent !default;
+$switch-on-bg: $accent;
 
-$switch-on-hovered-bg: lighten( $accent, 8) !default;
+$switch-on-hovered-bg: lighten( $accent, 8);
 
-$switch-on-hovered-bg: lighten( $accent, 8) !default;
+$switch-on-hovered-bg: lighten( $accent, 8);
 
-$switch-on-handle-bg: white !default;
-$switch-on-handle-shadow: null !default;
+$switch-on-handle-bg: white;
+$switch-on-handle-shadow: null;
 
-$switch-off-handle-bg: white !default;
+$switch-off-handle-bg: white;
 ````
 
 ## Version 3
@@ -222,26 +222,26 @@ $switch-off-handle-bg: white !default;
 
 
 ### Code
-````
-$switch-size: 6em !default;
+````scss
+$switch-size: 6em;
 
-$switch-track-size: 3em !default;
-$switch-container-padding-x: 2px !default;
+$switch-track-size: 3em;
+$switch-container-padding-x: 2px;
 
-$switch-label-display: inline !default;
-$switch-label-outer-spacing: 8px !default;
-$switch-label-text-transform: capitalize !default;
+$switch-label-display: inline;
+$switch-label-outer-spacing: 8px;
+$switch-label-text-transform: capitalize;
 
-$switch-on-bg: $accent !default;
+$switch-on-bg: $accent;
 
-$switch-on-focused-bg: lighten( $accent, 8) !default;
+$switch-on-focused-bg: lighten( $accent, 8);
 
-$switch-on-hovered-bg: lighten( $accent, 8) !default;
+$switch-on-hovered-bg: lighten( $accent, 8);
 
-$switch-on-handle-bg: white !default;
-$switch-on-handle-shadow: null !default;
+$switch-on-handle-bg: white;
+$switch-on-handle-shadow: null;
 
-$switch-off-handle-bg: white !default;
+$switch-off-handle-bg: white;
 ````
 
 # Bootstrap Theme
@@ -256,33 +256,33 @@ $switch-off-handle-bg: white !default;
 
 ### Code
 
-````
-$switch-label-display: inline !default;
-$switch-label-text-transform: capitalize !default;
+````scss
+$switch-label-display: inline;
+$switch-label-text-transform: capitalize;
 
-$switch-container-shadow: inset 0 0 0 1px darken($button-bg, 7) !default;
-$switch-container-focused-shadow: none !default;
+$switch-container-shadow: inset 0 0 0 1px darken($button-bg, 7);
+$switch-container-focused-shadow: none;
 
-$switch-on-bg: white !default;
-$switch-on-text: $text-color !default;
-$switch-on-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
+$switch-on-bg: white;
+$switch-on-text: $text-color;
+$switch-on-focused-shadow: 0 0 0 3px rgba($accent, 0.5);
 
-$switch-on-hovered-bg: white !default;
+$switch-on-hovered-bg: white;
 
-$switch-on-handle-bg: $accent !default;
+$switch-on-handle-bg: $accent;
 
-$switch-on-handle-hovered-bg: darken($accent, 8) !default;
+$switch-on-handle-hovered-bg: darken($accent, 8);
 
-$switch-off-bg: white !default;
-$switch-off-text: $text-color !default;
-$switch-off-border: darken($button-bg, 7) !default;
-$switch-off-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
+$switch-off-bg: white;
+$switch-off-text: $text-color;
+$switch-off-border: darken($button-bg, 7);
+$switch-off-focused-shadow: 0 0 0 3px rgba($accent, 0.5);
 
-$switch-off-hovered-bg: white !default;
+$switch-off-hovered-bg: white;
 
-$switch-off-handle-bg: $button-bg !default;
+$switch-off-handle-bg: $button-bg;
 
-$switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
+$switch-off-handle-hovered-bg: darken($button-bg, 8);
 ````
 
 ## Version 2
@@ -293,38 +293,38 @@ $switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
 
 ### Code
 
-````
-$switch-size: 6em !default;
+````scss
+$switch-size: 6em;
 
-$switch-container-padding-x: 1px !default;
+$switch-container-padding-x: 1px;
 
-$switch-handle-size: 3em !default;
+$switch-handle-size: 3em;
 
-$switch-label-display: inline !default;
-$switch-label-text-transform: capitalize !default;
+$switch-label-display: inline;
+$switch-label-text-transform: capitalize;
 
-$switch-container-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1) !default;
-$switch-container-focused-shadow: none !default;
+$switch-container-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+$switch-container-focused-shadow: none;
 
-$switch-on-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
+$switch-on-focused-shadow: 0 0 0 3px rgba($accent, 0.5);
 
-$switch-on-hovered-bg: darken($accent, 8) !default;
-$switch-on-hovered-text: white !default;
+$switch-on-hovered-bg: darken($accent, 8);
+$switch-on-hovered-text: white;
 
-$switch-on-handle-bg: $button-bg !default;
+$switch-on-handle-bg: $button-bg;
 
-$switch-on-handle-hovered-bg: darken($button-bg, 8) !default;
+$switch-on-handle-hovered-bg: darken($button-bg, 8);
 
-$switch-off-bg: white !default;
-$switch-off-text: $text-color !default;
-$switch-off-border: darken($button-bg, 7) !default;
-$switch-off-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
+$switch-off-bg: white;
+$switch-off-text: $text-color;
+$switch-off-border: darken($button-bg, 7);
+$switch-off-focused-shadow: 0 0 0 3px rgba($accent, 0.5);
 
-$switch-off-hovered-bg: white !default;
+$switch-off-hovered-bg: white;
 
-$switch-off-handle-bg: $button-bg !default;
+$switch-off-handle-bg: $button-bg;
 
-$switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
+$switch-off-handle-hovered-bg: darken($button-bg, 8);
 ````
 
 ## Version 3
@@ -334,40 +334,40 @@ $switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
 
 
 ### Code
-````
-$switch-track-size: 2em !default;
-$switch-container-padding-x: 0 !default;
+````scss
+$switch-track-size: 2em;
+$switch-container-padding-x: 0;
 
-$switch-handle-size: 2.5em !default;
+$switch-handle-size: 2.5em;
 
-$switch-label-display: inline !default;
-$switch-label-text-transform: capitalize !default;
+$switch-label-display: inline;
+$switch-label-text-transform: capitalize;
 
-$switch-container-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1) !default;
-$switch-container-focused-shadow: inset 0 0 0 3px lighten($accent, 25) !default;
+$switch-container-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
+$switch-container-focused-shadow: inset 0 0 0 3px lighten($accent, 25);
 
-$switch-on-focused-shadow: null !default;
+$switch-on-focused-shadow: null;
 
-$switch-on-hovered-bg: darken($accent, 8) !default;
-$switch-on-hovered-text: white !default;
+$switch-on-hovered-bg: darken($accent, 8);
+$switch-on-hovered-text: white;
 
-$switch-on-handle-bg: $button-bg !default;
-$switch-on-handle-border: $button-bg !default;
+$switch-on-handle-bg: $button-bg;
+$switch-on-handle-border: $button-bg;
 
-$switch-on-handle-hovered-bg: darken($button-bg, 8) !default;
-$switch-on-handle-hovered-border: darken($button-bg, 8) !default;
+$switch-on-handle-hovered-bg: darken($button-bg, 8);
+$switch-on-handle-hovered-border: darken($button-bg, 8);
 
-$switch-off-bg: white !default;
-$switch-off-text: $text-color !default;
-$switch-off-border: darken($button-bg, 7) !default;
+$switch-off-bg: white;
+$switch-off-text: $text-color;
+$switch-off-border: darken($button-bg, 7);
 
-$switch-off-hovered-bg: white !default;
+$switch-off-hovered-bg: white;
 
-$switch-off-handle-bg: $button-bg !default;
-$switch-off-handle-border: $button-bg !default;
+$switch-off-handle-bg: $button-bg;
+$switch-off-handle-border: $button-bg;
 
-$switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
-$switch-off-handle-hovered-border: darken($button-bg, 8) !default;
+$switch-off-handle-hovered-bg: darken($button-bg, 8);
+$switch-off-handle-hovered-border: darken($button-bg, 8);
 ````
 
 ## Version 4
@@ -377,42 +377,42 @@ $switch-off-handle-hovered-border: darken($button-bg, 8) !default;
 
 
 ### Code
-````
-$switch-border-radius: 0 !default;
+````scss
+$switch-border-radius: 0;
 
-$switch-handle-border-radius: 0 !default;
-$switch-handle-border-width: 1px !default;
+$switch-handle-border-radius: 0;
+$switch-handle-border-width: 1px;
 
-$switch-label-display: inline !default;
-$switch-label-text-transform: capitalize !default;
+$switch-label-display: inline;
+$switch-label-text-transform: capitalize;
 
-$switch-container-shadow: inset 0 0 0 1px darken($button-bg, 7) !default;
-$switch-container-focused-shadow: none !default;
+$switch-container-shadow: inset 0 0 0 1px darken($button-bg, 7);
+$switch-container-focused-shadow: none;
 
-$switch-on-bg: white !default;
-$switch-on-text: $text-color !default;
-$switch-on-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
+$switch-on-bg: white;
+$switch-on-text: $text-color;
+$switch-on-focused-shadow: 0 0 0 3px rgba($accent, 0.5);
 
-$switch-on-hovered-bg: white !default;
+$switch-on-hovered-bg: white;
 
-$switch-on-handle-bg: $accent !default;
-$switch-on-handle-border: $switch-on-handle-bg !default;
+$switch-on-handle-bg: $accent;
+$switch-on-handle-border: $switch-on-handle-bg;
 
-$switch-on-handle-hovered-bg: darken($accent, 8) !default;
-$switch-on-handle-hovered-border: darken($switch-on-handle-hovered-bg, 2) !default;
+$switch-on-handle-hovered-bg: darken($accent, 8);
+$switch-on-handle-hovered-border: darken($switch-on-handle-hovered-bg, 2);
 
-$switch-off-bg: white !default;
-$switch-off-text: $text-color !default;
-$switch-off-border: darken($button-bg, 7) !default;
-$switch-off-focused-shadow: 0 0 0 3px rgba($accent, 0.5) !default;
+$switch-off-bg: white;
+$switch-off-text: $text-color;
+$switch-off-border: darken($button-bg, 7);
+$switch-off-focused-shadow: 0 0 0 3px rgba($accent, 0.5);
 
-$switch-off-hovered-bg: white !default;
+$switch-off-hovered-bg: white;
 
-$switch-off-handle-bg: $button-bg !default;
-$switch-off-handle-border: $switch-off-handle-bg !default;
+$switch-off-handle-bg: $button-bg;
+$switch-off-handle-border: $switch-off-handle-bg;
 
-$switch-off-handle-hovered-bg: darken($button-bg, 8) !default;
-$switch-off-handle-hovered-border: darken($switch-off-handle-hovered-bg, 2) !default;
+$switch-off-handle-hovered-bg: darken($button-bg, 8);
+$switch-off-handle-hovered-border: darken($switch-off-handle-hovered-bg, 2);
 ````
 ## Version 5
 
@@ -421,7 +421,7 @@ $switch-off-handle-hovered-border: darken($switch-off-handle-hovered-bg, 2) !def
 
 
 ### Code
-````
-$switch-label-display: inline !default;
-$switch-label-text-transform: capitalize !default;
+````scss
+$switch-label-display: inline;
+$switch-label-text-transform: capitalize;
 ````
