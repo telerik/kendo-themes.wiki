@@ -344,7 +344,7 @@ $switch-label-text-transform: capitalize;
 $switch-container-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.1);
 $switch-container-focused-shadow: inset 0 0 0 3px lighten($accent, 25);
 
-$switch-on-focused-shadow: null;
+$switch-on-focused-shadow: false;
 
 $switch-on-hovered-bg: darken($accent, 8);
 $switch-on-hovered-text: white;
