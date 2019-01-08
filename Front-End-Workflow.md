@@ -33,7 +33,7 @@ To use visual tests when developing themes:
 1. In the root themes folder, run `npm run build` to build all themes.
 1. In `kendo-themes/packages/{themeName}`, where `themeName` is `default`, `bootstrap`, or `material`, execute `npm run watch`. The command runs the built theme and adds watchers for your local changes and theme output.
 1. Globally install [http-server](https://www.npmjs.com/package/http-server).
-1. In the `kendo-themes/packages/{themeName}` directory, run `http-serve` and follow the serving URL.
+1. In the `kendo-themes` directory, run `http-server` and follow the serving URL.
 1. Open `tests/visual/{componentName}.html` and make your changes in the code.
 1. Reload the browser. Your updates will be applied in the visual tests of the component.
 1. To apply and visualize your changes across all themes, run `npm run watch` in each theme directory and add a query parameter to the serving URL as follows:
