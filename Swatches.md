@@ -18,3 +18,29 @@ $theme-type: light;
 // Import the theme file
 @import "../all.scss";
 ```
+
+## Material swatches
+
+Material swatches are a little bit different in regards to how they are generated. The theme relies on two named colors:
+
+* `red`
+* `pink`
+* `purple`
+* `deepPurple`
+* `indigo`
+* `blue`
+* `lightBlue`
+* `cyan`
+* `teal`
+* `green`
+* `lightGreen`
+* `lime`
+* `yellow`
+* `amber`
+* `orange`
+* `deepOrange`
+* `brown`
+* `grey`
+* `blueGrey`
+
+and an additional `light` or `dark` theme type.
