@@ -7,4 +7,4 @@
 
 ## Knowledge Base
 
-* [Change the Kendo UI Switch Layout](https://github.com/telerik/kendo-themes/wiki/Kendo-UI-Switch-Layout)
+* [Change the Switch Layout](https://github.com/telerik/kendo-themes/wiki/Change-the-Switch-Layout)
