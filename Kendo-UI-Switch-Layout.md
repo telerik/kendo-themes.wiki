@@ -1,24 +1,25 @@
-With the new switch variables introduced in the latest release, the default styling of the switch component for each of the SASS themes can be modified to match the desired layout.
+With the new Switch variables that were introduced in the latest release, the default styling of the Switch component for each of the SASS themes can be modified to match the desired layout.
 
-The following article will demonstrate how the variables should be tweeked in order to achieve any of the predefined additional layouts of the switch component.
+This article demonstrates how to tweak the variables and achieve any of the additional predefined layouts of the Switch component.
 
 *  [Default Theme](#default-theme)
 *  [Material Theme](#material-theme)
 *  [Bootstrap Theme](#bootstrap-theme)
 
-# Default Theme
+## Default Theme
 
-### Layout
+### Default Layout
 
 ![default-default](https://user-images.githubusercontent.com/45764088/50648170-2527ab80-0f83-11e9-8ef0-8f9d8bf0fb1d.png)
 
-## Version 1
+### Default Version 1
 
-### Layout
+#### DefaultV1 Layout
 
 ![default-v1](https://user-images.githubusercontent.com/45764088/50648214-44bed400-0f83-11e9-8a42-bd479485a606.png)
 
-### Code
+#### DefaultV1 Code
+
 ````scss
 $switch-container-border-width: 1px;
 $switch-container-padding-x: 2px;
@@ -53,14 +54,14 @@ $switch-off-handle-hovered-bg: darken( white, 7 );
 $switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15);
 ````
 
-## Version 2
+### Default Version 2
 
-### Layout
+#### DefaultV2 Layout
 
 ![default-v2](https://user-images.githubusercontent.com/45764088/50648225-530cf000-0f83-11e9-8b78-b171af7e99d0.png)
 
+#### DefaultV2 Code
 
-### Code
 ````scss
 $switch-border-radius: 2px;
 
@@ -96,14 +97,13 @@ $switch-off-handle-hovered-bg: darken( white, 7 );
 $switch-off-handle-hovered-border: rgba(0, 0, 0, 0.15);
 ````
 
-## Version 3
+### Default Version 3
 
-### Layout
+#### DefaultV3 Layout
 
 ![default-v3](https://user-images.githubusercontent.com/45764088/50648274-72a41880-0f83-11e9-8282-72d1c7b6af6c.png)
 
-
-### Code
+#### DefaultV3 Code
 
 ````scss
 $switch-track-size: 1.8em;
@@ -124,14 +124,14 @@ $switch-off-focused-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15);
 $switch-off-handle-shadow: inset 0 0 0 1px $base-border;
 ````
 
-## Version 4
+### Default Version 4
 
-### Layout
+#### DefaultV4 Layout
 
 ![default-v4](https://user-images.githubusercontent.com/45764088/50648291-7afc5380-0f83-11e9-8d1e-4b5b9858fd81.png)
 
+#### DefaultV4 Code
 
-### Code
 ````scss
 $switch-label-display: none;
 
@@ -146,18 +146,19 @@ $switch-off-bg: darken( white, 5 );
 $switch-off-hovered-bg: darken( white, 7 );
 ````
 
-# Material Theme
+## Material Theme
 
-### Layout
+### Material Layout
 
 ![material-default](https://user-images.githubusercontent.com/45764088/50648920-26f26e80-0f85-11e9-8cbd-9c8b204bfe99.png)
 
-## Version 1
+### Material Version 1
 
-### Layout
+#### MaterialV1 Layout
 ![material-v1](https://user-images.githubusercontent.com/45764088/50648924-28239b80-0f85-11e9-914a-f31d5dfed781.png)
 
-### Code
+#### MaterialV1 Code
+
 ````scss
 $switch-size: 6em;
 
@@ -191,12 +192,14 @@ $switch-off-handle-bg: rgba(black, .38);
 $switch-off-handle-hovered-bg:  rgba(black, .5);
 ````
 
-## Version 2
+### Material Version 2
 
-### Layout
+#### MaterialV2 Layout
+
 ![material-v2](https://user-images.githubusercontent.com/45764088/50648927-2954c880-0f85-11e9-8765-9fd5484a6ccf.png)
 
-### Code
+#### MaterialV2 Code
+
 ````scss
 $switch-size: 6em;
 
@@ -215,13 +218,14 @@ $switch-on-handle-shadow: null;
 $switch-off-handle-bg: white;
 ````
 
-## Version 3
+### Material Version 3
 
-### Layout
+#### MaterialV3 Layout
+
 ![material-v3](https://user-images.githubusercontent.com/45764088/50648929-2bb72280-0f85-11e9-8a3e-0d17aea916b1.png)
 
+#### MaterialV3 Code
 
-### Code
 ````scss
 $switch-size: 6em;
 
@@ -244,17 +248,20 @@ $switch-on-handle-shadow: null;
 $switch-off-handle-bg: white;
 ````
 
-# Bootstrap Theme
-### Layout
+## Bootstrap Theme
+
+### Bootstrap Layout
+
 ![bootstrap-default](https://user-images.githubusercontent.com/45764088/50649409-7ab18780-0f86-11e9-8f59-24ead054b7aa.png)
 
-## Version 1
+### Bootstrap Version 1
 
-### Layout
+#### BootstrapV1 Layout
+
 ![bootstrap-v1](https://user-images.githubusercontent.com/45764088/50649411-7be2b480-0f86-11e9-97fa-01924a1c6391.png)
 
 
-### Code
+#### BootstrapV1 Code
 
 ````scss
 $switch-label-display: inline;
@@ -285,13 +292,13 @@ $switch-off-handle-bg: $button-bg;
 $switch-off-handle-hovered-bg: darken($button-bg, 8);
 ````
 
-## Version 2
+### Bootstrap Version 2
 
-### Layout
+#### BootstrapV2 Layout
+
 ![bootstrap-v2](https://user-images.githubusercontent.com/45764088/50649415-7d13e180-0f86-11e9-8f37-888ce181ca2e.png)
 
-
-### Code
+#### BootstrapV2 Code
 
 ````scss
 $switch-container-padding-x: 1px;
@@ -325,13 +332,14 @@ $switch-off-handle-bg: $button-bg;
 $switch-off-handle-hovered-bg: darken($button-bg, 8);
 ````
 
-## Version 3
+### Bootstrap Version 3
 
-### Layout
+#### BootstrapV3 Layout
+
 ![bootstrap-v3](https://user-images.githubusercontent.com/45764088/50649419-7e450e80-0f86-11e9-8675-55843ecefb8a.png)
 
+#### BootstrapV3 Code
 
-### Code
 ````scss
 $switch-track-size: 2em;
 $switch-container-padding-x: 0;
@@ -368,13 +376,14 @@ $switch-off-handle-hovered-bg: darken($button-bg, 8);
 $switch-off-handle-hovered-border: darken($button-bg, 8);
 ````
 
-## Version 4
+### Bootstrap Version 4
 
-### Layout
+#### BootstrapV4 Layout
+
 ![bootstrap-v4](https://user-images.githubusercontent.com/45764088/50649421-7f763b80-0f86-11e9-90d9-b72d4b4563b3.png)
 
+#### BootstrapV4 Code
 
-### Code
 ````scss
 $switch-border-radius: 0;
 
@@ -412,13 +421,15 @@ $switch-off-handle-border: $switch-off-handle-bg;
 $switch-off-handle-hovered-bg: darken($button-bg, 8);
 $switch-off-handle-hovered-border: darken($switch-off-handle-hovered-bg, 2);
 ````
-## Version 5
 
-### Layout
+### Bootstrap Version 5
+
+#### BootstrapV5 Layout
+
 ![bootstrap-v5](https://user-images.githubusercontent.com/45764088/50649428-813fff00-0f86-11e9-9801-5136b2213adf.png)
 
+#### BootstrapV5 Code
 
-### Code
 ````scss
 $switch-label-display: inline;
 $switch-label-text-transform: capitalize;
