@@ -30,7 +30,7 @@ To guard against regressions and make pull request reviews easier, the CI build 
 
 To use visual tests when developing themes:
 
-1. In the root themes folder, run `npm run build` to build all themes.
+1. In the root themes folder, run `npm run sass` (or `npm run dart`) to build all themes.
 1. In `kendo-themes/packages/{themeName}`, where `themeName` is `default`, `bootstrap`, or `material`, execute `npm run watch`. The command runs the built theme and adds watchers for your local changes and theme output.
 1. Globally install [http-server](https://www.npmjs.com/package/http-server).
 1. In the `kendo-themes` directory, run `http-server` and follow the serving URL.
