@@ -39,5 +39,13 @@ To use visual tests when developing themes:
 1. To apply and visualize your changes across all themes, run `npm run watch` in each theme directory and add a query parameter to the serving URL as follows:
   * `tests/visual/{componentName}.html?material`
   * `tests/visual/{componentName}.html?bootstrap`
+8. After commit, Travis CI generates an additional commit including binary files for every change in visual tests. To remove the unnecessary commits, run the following commands:
+```
+git checkout develop
+git pl
+git checkout my-branch
+git rebase -i origin/develop
+```
+in the editor of choice drop the unwanted commits by replacing *pick* command with *drop* (or just *d*) and save. Then push the changes with `git push -f`.
 
 Happy visual test coding!
