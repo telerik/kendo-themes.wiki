@@ -211,7 +211,7 @@ $half-icon-size: $icon-size / 2;
 // Layout vars
 $toolbar-padding-x: 8px !default;
 $toolbar-padding-y: 4px !default;
-//Theme vars
+// Theme vars
 $toolbar-bg: #f6f6f6 !default
 $toolbar-text: #656565 !default
 
