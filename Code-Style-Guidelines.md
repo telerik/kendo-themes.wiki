@@ -10,6 +10,7 @@ To ensure the quality and consistency of the code when contributing to the `kend
 *  [Avoid Overrides in Derived Themes](#avoid-overrides-in-derived-themes)
 *  [Allow Overrides of Variables](#allow-overrides-of-variables)
 *  [Use Consistent Variable Naming](#use-consistent-variable-naming)
+*  [Group variables by element](#group-variables-by-element)
 *  [Document Variables for Public Use](#documnt-variables-for-public-use)
 
 ## Include Visual Tests
@@ -200,6 +201,30 @@ $half-icon-size: $icon-size / 2;
   Consider the following subtitutions:
   - `size` instead of `width` or `height`
   - `offset` instead of `margin-left`
+
+## Group variables by element
+* Variables should be grouped by element/selector in top-to-bottom visual appearance order, starting from the variables used in the __layout.scss_ file, followed by the ones in the __theme.scss_ file, e.g:
+
+```scss
+// Toolbar main element vars
+
+// Layout vars
+$toolbar-padding-x: 8px !default;
+$toolbar-padding-y: 4px !default;
+//Theme vars
+$toolbar-bg: #f6f6f6 !default
+$toolbar-text: #656565 !default
+
+// Toolbar button element vars
+
+// Layout vars
+$toolbar-button-padding-x: 4px !default;
+$toolbar-button-padding-y: 2px !default;
+// Theme vars
+$toolbar-button-bg: #ff6358 !default;
+$toolbar-button-text: contrast-wcag( $accent ) !default;
+```
+
 
 ## Document Variables for Public Use
 
