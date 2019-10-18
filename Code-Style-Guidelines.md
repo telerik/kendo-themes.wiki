@@ -10,7 +10,7 @@ To ensure the quality and consistency of the code when contributing to the `kend
 *  [Avoid Overrides in Derived Themes](#avoid-overrides-in-derived-themes)
 *  [Allow Overrides of Variables](#allow-overrides-of-variables)
 *  [Use Consistent Variable Naming](#use-consistent-variable-naming)
-*  [Group variables by element](#group-variables-by-element)
+*  [Group Variables by Element](#group-variables-by-element)
 *  [Document Variables for Public Use](#documnt-variables-for-public-use)
 
 ## Include Visual Tests
@@ -202,7 +202,7 @@ $half-icon-size: $icon-size / 2;
   - `size` instead of `width` or `height`
   - `offset` instead of `margin-left`
 
-## Group variables by element
+## Group Variables by Element
 * Variables should be grouped by element/selector in top-to-bottom visual appearance order, starting from the variables used in the __layout.scss_ file, followed by the ones in the __theme.scss_ file, e.g:
 
 ```scss
