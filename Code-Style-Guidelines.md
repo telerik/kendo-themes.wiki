@@ -88,6 +88,8 @@ Each component directory contains as a minimum the `_layout.scss` and `_theme.sc
 }
 ```
 
+Check the [Layout and Theme CSS Properties list](https://github.com/telerik/kendo-themes/wiki/Layout-and-Theme-CSS-Properties-List) for further info.
+
 ## Avoid Using `!important`
 
 * Avoid using `!important` styles unless absolutely necessary, in favor of meaningful selectors, even if that means changes in rendering because CSS rules that use the `!important` modifier are hard to maintain and very hard to override by customer code. 
