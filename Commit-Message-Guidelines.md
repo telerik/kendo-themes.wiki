@@ -85,13 +85,19 @@ When creating the body:
 
 * Use the Imperative Mood. For example, "change", and not "changed" or "changes".
 * Include the motivation for the change and contrast this with the previous behavior.
+* Reference the GitHub issues that this commit targets.
+
+The following example provides a Git command for a commit message of the `fix` type.
+
+```
+git commit -m 'fix(grid): missing left border' -m 'telerik/kendo-themes/issues/1234'
+```
 
 ## Footer
 
 When creating the footer:
 
 * Include all the information about any **Breaking Changes**.
-* Reference the GitHub issues that this commit **Closes**.
 
 When implementing a **Breaking Change** commit message:
 
