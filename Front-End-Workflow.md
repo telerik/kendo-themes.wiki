@@ -16,7 +16,19 @@ When improving a theme to support a new component:
 1. Run `npm run watch` in the theme directory (`kendo-themes/packages/{themeName}`) to build the theme whenever you make changes.
 1. Style away!
 1. Rebase your branch and make sure there are no merge conflicts.
-1. Create a Pull Request and assign it to a reviewer.
+1. Create a Pull Request:
+    1. In the description of the PR, use the following keywords:
+        ```
+        fixes: #1234                ==>    The PR fixes the "1234" issue. When it is merged, the issue will be automatically closed.
+        targets: #1234              ==>    The PR fixes the "1234" issue. When it is merged, the person who merges the PR should move the issue to "Ready for test" and a QA must test the fix. 
+        related to: #1234           ==>    The PR is related to the "1234" issue. However, it doesn't fix it entirely.
+        required: #1234             ==>    In order for another PR to works, this must be merged.
+        needed for: #1234           ==>    Same as the above.
+        prerequisite for: #1234     ==>    Same as the above.
+        requires: #1234             ==>    In order for this to work, another PR must be merged.
+        needs: #1234                ==>    Same as the above.
+        ```
+    1. Assign it to a reviewer.
 
 * [Themes documentation (`kendo-themes` repository)](https://github.com/telerik/kendo-themes)
 
