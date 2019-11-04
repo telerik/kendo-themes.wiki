@@ -9,6 +9,8 @@ The `kendo-themes` project is a monorepo which hosts the packages for all availa
 * [Front-End Workflow](https://github.com/telerik/kendo-themes/wiki/Front-End-Workflow)
 * [[Swatches]]
 * [[Font Icons]]
+* [[Layout and Theme CSS Properties list]]
+
 
 ## Knowledge Base
 
