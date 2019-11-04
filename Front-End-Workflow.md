@@ -46,6 +46,10 @@ git pl
 git checkout my-branch
 git rebase -i origin/develop
 ```
+
+> **Important**: `pl` stands for the following `alias`<br />
+> ``pl = "!f() { git fetch --prune; git rebase --preserve-merges `git tracked` ; }; f"``
+
 in the editor of choice drop the unwanted commits by replacing *pick* command with *drop* (or just *d*) and save. Then push the changes with `git push -f`.
 
 Happy visual test coding!
