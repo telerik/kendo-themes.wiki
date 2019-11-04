@@ -5,6 +5,8 @@
 * [Front-End Workflow](https://github.com/telerik/kendo-themes/wiki/Front-End-Workflow)
 * [[Swatches]]
 * [[Font Icons]]
+* [Layout and Theme CSS Properties list](https://github.com/telerik/kendo-themes/wiki/Layout-and-Theme-CSS-Properties-List)
+
 
 ## Knowledge Base
 
