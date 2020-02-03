@@ -4,7 +4,7 @@ The `kendo-themes` project is a monorepo which hosts the packages for all availa
 
 ## Up and Running
 
-* [[Code Style Guidelines]]
+* [[Core Code Concepts]]
 * [[Commit Message Guidelines]]
 * [Front-End Workflow](https://github.com/telerik/kendo-themes/wiki/Front-End-Workflow)
 * [[Swatches]]
