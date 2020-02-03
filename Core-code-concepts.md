@@ -1,6 +1,6 @@
 To ensure the quality and consistency of the code when contributing to the `kendo-themes` repository, try to follow certain guidelines.
 
-## In This Article 
+## Table of Contents
 
 *  [Include Visual Tests](#include-visual-tests)
 *  [Wrap All Code in Modules](#wrap-all-code-in-modules)
