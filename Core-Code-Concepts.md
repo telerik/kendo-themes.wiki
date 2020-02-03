@@ -1,18 +1,5 @@
 To ensure the quality and consistency of the code when contributing to the `kendo-themes` repository, try to follow certain guidelines.
 
-## Table of Contents
-
-*  [Include Visual Tests](#include-visual-tests)
-*  [Wrap All Code in Modules](#wrap-all-code-in-modules)
-*  [Split Layout from Theming Styles](#split-layout-from-themeing-styles)
-*  [Avoid Using `!important`](#avoid-using-!important)
-*  [Reuse Identical Code](#reuse-identical-code)
-*  [Avoid Overrides in Derived Themes](#avoid-overrides-in-derived-themes)
-*  [Allow Overrides of Variables](#allow-overrides-of-variables)
-*  [Use Consistent Variable Naming](#use-consistent-variable-naming)
-*  [Group Variables by Element](#group-variables-by-element)
-*  [Document Variables for Public Use](#documnt-variables-for-public-use)
-
 ## Include Visual Tests
 
 [More about the reasoning behind the process](https://github.com/telerik/kendo-theme-default/issues/720)
@@ -89,24 +76,6 @@ Each component directory contains as a minimum the `_layout.scss` and `_theme.sc
 ```
 
 Check the [Layout and Theme CSS Properties list](https://github.com/telerik/kendo-themes/wiki/Layout-and-Theme-CSS-Properties-List) for further info.
-
-## Avoid Using `!important`
-
-* Avoid using `!important` styles unless absolutely necessary, in favor of meaningful selectors, even if that means changes in rendering because CSS rules that use the `!important` modifier are hard to maintain and very hard to override by customer code. 
-
-  Exceptions from this rule are acceptable only in cases where overrides of a style can break the functionality of the component and are easily overwritten. 
-
-  For example:
-  - The Upload component uses `font: 200px monochrome` on a hidden `<input type=file>`. Changing this setting will break the Upload functionality but it is very easy for users to add a `#my-container input { font-size: 20px; }` rule that handles this issue.
-  - The auto-fit functionality of the Grid columns measures text through a table that needs to have `table-layout: auto` and no column widths.
-
-* Document each use of `!important` in an inline comment and describe why it is needed.
-
-  ```scss
-  // from Upload/_layout.scss
-  // Font should not depend on outside styles. Otherwise, the Upload may break.
-  font: 170px monospace !important; // sass-lint:disable-line no-important
-  ```
 
 ## Reuse Identical Code
 
@@ -230,17 +199,17 @@ $toolbar-button-text: contrast-wcag( $accent ) !default;
 
 ## Document Variables for Public Use
 
-* Adding a triple-slash comment above a variable marks it as a public variable and lists it in the customization help topic.
+Adding a triple-slash comment above a variable marks it as a public variable and lists it in the customization help topic.
 
-  ```scss
-  /// The background of alternating rows.
-  $grid-alt-bg: fuchsia !default;
-  ```
+```scss
+/// The background of alternating rows.
+$grid-alt-bg: fuchsia !default;
+```
 
-* To group variables under the same section, use the `@group` tag.
+To group variables under the same section, use the `@group` tag.
 
-  ```scss
-  /// The background of alternating rows.
-  /// @group grid
-  $grid-alt-bg: fuchsia !default;
-  ```
+```scss
+/// The background of alternating rows.
+/// @group grid
+$grid-alt-bg: fuchsia !default;
+```
