@@ -4,7 +4,13 @@ Due to the complexity of the themes, we rely on postcss, autoprefixer and postcs
 
 ## Using gulp
 
-The following setup will generate `./dist/kendo-theme.css` from source `./sass/kendo-theme.scss`. Note that we are including `/dist/all.scss`, which is a flattened single-file version of the theme for faster compilation.
+The following setup will generate `./dist/kendo-theme.css` from source `./sass/kendo-theme.scss`.
+
+Please note:
+* we are including `/dist/all.scss`, which is a flattened single-file version of the theme for faster compilation.
+* prefixes will be generated for browsers having at least 10% market share.
+* `sassOptions.precision` setting has no effect when using dart-sass.
+* make sure you install [gulp-sass](https://www.npmjs.com/package/gulp-sass), [node-sass](https://www.npmjs.com/package/node-sass), [dart-sass](https://www.npmjs.com/package/dart-sass), [gulp-postcss](https://www.npmjs.com/package/gulp-postcss), [autoprefixer](https://www.npmjs.com/package/autoprefixer), [postcss-calc](https://www.npmjs.com/package/postcss-calc) and [fibers](https://www.npmjs.com/package/fibers).
 
 ```scss
 // assuming ./sass/kendo-theme.scss
@@ -44,3 +50,59 @@ gulp.task('sass', function () {
         .pipe(gulp.dest('./dist'));
 });
 ```
+
+## Using webpack
+
+Make sure you install [style-loader](https://www.npmjs.com/package/style-loader), [sass-loader](https://www.npmjs.com/package/sass-loader), [node-sass](https://www.npmjs.com/package/node-sass), [dart-sass](https://www.npmjs.com/package/dart-sass), [postcss-loader](https://www.npmjs.com/package/postcss-loader), [autoprefixer](https://www.npmjs.com/package/autoprefixer), [postcss-calc](https://www.npmjs.com/package/postcss-calc) and [fibers](https://www.npmjs.com/package/fibers).
+
+```scss
+// assuming ./sass/kendo-theme.scss
+@import "~@progress/kendo-theme-default/dist/all.scss";
+```
+
+```js
+module.exports = {
+    module: {
+        rules: [
+            {
+                test: /\.scss$/i,
+                use: [
+                    // Creates `style` nodes from JS strings
+                    'style-loader',
+                    // Translates CSS into CommonJS
+                    'css-loader',
+                    // PostCSS
+                    {
+                        loader: 'postcss-loader',
+                        options: {
+                            precision: 10,
+                            plugins: [
+                                require('autoprefixer')(),
+                                require('postcss-calc')()
+                            ]
+                        }
+                    },
+                    // Compiles Sass to CSS
+                    {
+                        loader: 'sass-loader',
+                        options: {
+                            implementation: require('node-sass'),
+                            // implementation: require('dart-sass'),
+                            sassOptions: {
+                                precision: 10,
+                                // fiber: require('fibers')
+                            }
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+};
+```
+
+## Further reading
+
+* [[Customizing themes]]
+* Include a theme in React project
+* Include a theme in Angular project
