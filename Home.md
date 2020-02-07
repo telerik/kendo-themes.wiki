@@ -36,5 +36,5 @@ npm install --save @progress/kendo-theme-material
 
 * [[Compiling themes]]
 * [[Customizing themes]]
-* Include a theme in React project
-* Include a theme in Angular project
+* [[Including themes in React projects]]
+* [[Including themes in Angular projects]]
