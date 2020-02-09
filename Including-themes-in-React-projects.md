@@ -99,3 +99,8 @@ ReactDOM.render(
     document.querySelector('my-app')
 );
 ```
+
+## Further reading
+
+* [[Compiling themes]]
+* [[Customizing themes]]
