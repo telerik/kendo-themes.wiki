@@ -1,4 +1,4 @@
-You can include kendo-themes in your Ract project in one of three ways: using external link; using precompiled css file or by compiling the themes from source.
+You can include kendo-themes in your Ract project in one of three ways: using external link, using precompiled css file or by compiling the themes from source.
 
 All three examples are available on stackblitz:
 
