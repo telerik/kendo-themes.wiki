@@ -30,7 +30,7 @@ The simplest way is to paste a CDN link in the `head` element of your page. Whil
 
 Each theme includes a precompiled `dist/all.css` CSS file that contains the styles for all Kendo UI components. To use a theme, reference it from a scss file inside your.
 
-While using precompiled css file is faster than compiling themes from source, the approach has drawbacks: it includes CSS for components that are not used in the application; it does not provide options for theme customization through sass variables; finally, you have to resort to importing a static css inside a scss file.
+While using precompiled css file is faster than compiling themes from source, the approach has drawbacks: it includes CSS for components that are not used in the application; it does not provide options for theme customization through sass variables; finally, you have to resort to importing a static css file inside a scss file.
 
 ```scss
 // Assuming ./app/app.component.scss
@@ -78,3 +78,8 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {}
 ```
+
+## Further reading
+
+* [[Compiling themes]]
+* [[Customizing themes]]
