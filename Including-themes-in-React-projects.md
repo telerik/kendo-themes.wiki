@@ -1,8 +1,33 @@
-You can include in one of two ways: by using precompiled css file or by compiling the themes from source.
+You can include kendo-themes in your Ract project in one of three ways: using external link; using precompiled css file or by compiling the themes from source.
+
+All three examples are available on stackblitz:
+
+* <https://stackblitz.com/edit/kendo-theme-react-external-link>
+* <https://stackblitz.com/edit/kendo-theme-react-precompiled-css>
+* <https://stackblitz.com/edit/kendo-theme-react-from-source>
+
+## Using external (CDN) link
+
+The simplest way is to paste a CDN link in the `head` element of your page. While we don't provide a CDN ourselves, a link can be extracted from [unpkg](https://unpkg.com), like so:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Including Kendo UI theme as external link</title>
+    <link rel="stylesheet" href="https://unpkg.com/@progress/kendo-theme-default@latest/dist/all.css" />
+</head>
+<body>
+
+    <!-- your app here -->
+    
+</body>
+</html>
+```
 
 ## Using precompiled CSS
 
-Each theme includes a precompiled `dist/all.css` CSS file that contains the styles for all Kendo UI components. To use theme, reference it in the `App.jsx` file of the application.
+Each theme includes a precompiled `dist/all.css` CSS file that contains styles for all Kendo UI components. To use a theme, reference it in the `App.jsx` file of the application.
 
 While using precompiled css file is faster than compiling themes from source, the approach has drawbacks: it includes CSS for components that are not used in the application; it does not provide options for theme customization through sass variables.
 
@@ -41,15 +66,15 @@ ReactDOM.render(
 With this setup, you can customize the themes using variables. For example, you can change the primary color from orange to green with the following lines:
 
 ```scss
-// Assuming ./src/sass/app.scss
+// Assuming ./src/app.scss
 $primary: green;
 
-import '~@progress/kendo-theme-default/dist/all.scss';
+@import '~@progress/kendo-theme-default/dist/all.scss';
 ```
 
 ```jsx
 // Assuming ./src/App.jsx
-import './sass/app.scss';
+import './app.scss';
 
 import React from 'react';
 import ReactDOM from 'react-dom';
