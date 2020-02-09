@@ -2,9 +2,9 @@ You can include kendo-themes in your Angular project in one of two ways: using e
 
 The examples are available on stackblitz:
 
-* https://stackblitz.com/edit/kendo-theme-angular-external-link
-* https://stackblitz.com/edit/kendo-theme-angular-precompiled-css
-* https://stackblitz.com/edit/kendo-theme-angular-from-source
+* <https://stackblitz.com/edit/kendo-theme-angular-external-link>
+* <https://stackblitz.com/edit/kendo-theme-angular-precompiled-css>
+* <https://stackblitz.com/edit/kendo-theme-angular-from-source>
 
 ## Using external (CDN) link
 
