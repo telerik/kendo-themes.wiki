@@ -102,5 +102,6 @@ ReactDOM.render(
 
 ## Further reading
 
+* [[Known issues]]
 * [[Compiling themes]]
 * [[Customizing themes]]
