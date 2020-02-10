@@ -1,4 +1,13 @@
-## Up and Running
+## Usage
+
+* [[Known issues]]
+* [[Compiling themes]]
+* [[Customizing themes]]
+* [[Including themes in React projects]]
+* [[Including themes in Angular projects]]
+
+
+## Theme development
 
 * [[Code Styleguide]]
 * [[Core Code Concepts]]
