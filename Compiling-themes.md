@@ -103,6 +103,7 @@ module.exports = {
 
 ## Further reading
 
+* [[Known issues]]
 * [[Customizing themes]]
-* Include a theme in React project
-* Include a theme in Angular project
+* [[Including themes in React projects]]
+* [[Including themes in Angular projects]]
