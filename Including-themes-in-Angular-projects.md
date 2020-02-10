@@ -81,5 +81,6 @@ export class AppComponent {}
 
 ## Further reading
 
+* [[Known issues]]
 * [[Compiling themes]]
 * [[Customizing themes]]
