@@ -45,6 +45,7 @@ Stackblitz example <https://stackblitz.com/edit/kendo-theme-react-selected-compo
 * [[Default theme]]
 * [[Bootstrap theme]]
 * [[Material theme]]
+* [[Known issues]]
 * [[Compiling themes]]
 * [[Including themes in React projects]]
 * [[Including themes in Angular projects]]
