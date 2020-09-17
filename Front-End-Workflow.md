@@ -10,10 +10,9 @@ This article demonstrates the workflow for the Kendo UI themes generation, manag
 When improving a theme to support a new component:
 
 1. Clone the themes repository into the `kendo-themes` folder.
-1. In the component repo, link the theme through NPM by running the `npm link ../kendo-themes/packages/{themeName}` command, where `themeName` is `default`, `bootstrap`, or `material`.
-1. Run the component demos with the `gulp start` or `gulp docs` command.
+1. Bootstrap the repo running `npm install`. It will install and link all themes.
 1. In the theme repo, create a new branch for your component with the `git checkout -b my-component` command.
-1. Run `npm run watch` in the theme directory (`kendo-themes/packages/{themeName}`) to build the theme whenever you make changes.
+1. Run `npm run sass` in the anywhere in the repo to build all themes.
 1. Style away!
 1. Rebase your branch and make sure there are no merge conflicts.
 1. Create a Pull Request:
@@ -45,7 +44,7 @@ To use visual tests when developing themes:
 1. In the root themes folder, run `npm run sass` (or `npm run dart`) to build all themes.
 1. In `kendo-themes/packages/{themeName}`, where `themeName` is `default`, `bootstrap`, or `material`, execute `npm run watch`. The command runs the built theme and adds watchers for your local changes and theme output.
 1. Globally install [http-server](https://www.npmjs.com/package/http-server).
-1. In the `kendo-themes` directory, run `http-server` and follow the serving URL.
+1. In the `kendo-themes` directory, run `npm run serve-tests` and follow the serving URL.
 1. Open `tests/visual/{componentName}.html` and make your changes in the code.
 1. Reload the browser. Your updates will be applied in the visual tests of the component.
 1. To apply and visualize your changes across all themes, run `npm run watch` in each theme directory and add a query parameter to the serving URL as follows:
