@@ -12,7 +12,8 @@ When improving a theme to support a new component:
 1. Clone the themes repository into the `kendo-themes` folder.
 1. Bootstrap the repo running `npm install`. It will install and link all themes.
 1. In the theme repo, create a new branch for your component with the `git checkout -b my-component` command.
-1. Run `npm run sass` in the anywhere in the repo to build all themes.
+1. Run `npm run bootstrap`.
+1. Run `npm run sass` anywhere in the repo to build all themes.
 1. Style away!
 1. Rebase your branch and make sure there are no merge conflicts.
 1. Create a Pull Request:
