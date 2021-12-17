@@ -90,7 +90,7 @@ When creating the body:
 The following example provides a Git command for a commit message of the `fix` type.
 
 ```
-git commit -m 'fix(grid): missing left border' -m 'telerik/kendo-themes/issues/1234'
+git commit -m 'fix(grid): missing left border'
 ```
 
 ## Footer
