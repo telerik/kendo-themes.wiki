@@ -14,7 +14,7 @@ Please note:
 
 ```scss
 // assuming ./sass/kendo-theme.scss
-@import "../node_modules/@progress/kendo-theme-default/dist/all.scss";
+@import "~@progress/kendo-theme-default/dist/all.scss";
 ```
 
 ```js
@@ -23,7 +23,26 @@ const sass = require('gulp-sass');
 const postcss = require("gulp-postcss");
 const autoprefixer = require("autoprefixer");
 const calc = require("postcss-calc");
-const Fiber = require('fibers');
+
+// An importer that redirects relative URLs starting with "~" to
+// `node_modules`.
+function packageImporter(url) {
+
+    // If the doesn't start with ~, return it as is.
+    if (!url.startsWith('~')) {
+        return null;
+    }
+
+    const nodeModules = path.resolve('./node_modules');
+
+    // Create a new url to the correct location
+    const file = path.resolve(
+        nodeModules,
+        url.slice(1)
+    );
+
+    return { file };
+}
 
 // Use node sass
 sass.compiler = require('node-sass');
@@ -41,7 +60,7 @@ const postcssPlugins = [
 const sassOptions = {
     precision: 10,
     outputStyle: 'expanded',
-    fiber: Fiber
+    importer: [packageImporter]
 };
 gulp.task('sass', function () {
     return gulp.src('./sass/**/*.scss')
