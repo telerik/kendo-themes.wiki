@@ -27,3 +27,5 @@ To ensure the consistency of the issues/PRs when opening them to the kendo-theme
 1. When opening a new PR, assign yourself.
 1. Add a label with the name of the component (e.g. `C:Grid`)
 1. In the description box, link the issue with the keywords: `closes`, `fixes`, or `resolves`.
+
+Additionally, please check this procedure that the FE team base on: https://github.com/orgs/telerik/teams/web-components-and-tools/discussions/3
