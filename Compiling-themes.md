@@ -10,7 +10,7 @@ Please note:
 * we are including `/dist/all.scss`, which is a flattened single-file version of the theme for faster compilation.
 * prefixes will be generated for browsers having at least 10% market share.
 * `sassOptions.precision` setting has no effect when using dart-sass.
-* make sure you install [gulp-sass](https://www.npmjs.com/package/gulp-sass), [node-sass](https://www.npmjs.com/package/node-sass), [dart-sass](https://www.npmjs.com/package/dart-sass), [gulp-postcss](https://www.npmjs.com/package/gulp-postcss), [autoprefixer](https://www.npmjs.com/package/autoprefixer), [postcss-calc](https://www.npmjs.com/package/postcss-calc) and [fibers](https://www.npmjs.com/package/fibers).
+* make sure you install [gulp-sass](https://www.npmjs.com/package/gulp-sass), [node-sass](https://www.npmjs.com/package/node-sass), [dart-sass](https://www.npmjs.com/package/dart-sass), [gulp-postcss](https://www.npmjs.com/package/gulp-postcss), [autoprefixer](https://www.npmjs.com/package/autoprefixer) and [postcss-calc](https://www.npmjs.com/package/postcss-calc).
 
 ```scss
 // assuming ./sass/kendo-theme.scss
@@ -72,7 +72,7 @@ gulp.task('sass', function () {
 
 ## Using webpack
 
-Make sure you install [style-loader](https://www.npmjs.com/package/style-loader), [sass-loader](https://www.npmjs.com/package/sass-loader), [node-sass](https://www.npmjs.com/package/node-sass), [dart-sass](https://www.npmjs.com/package/dart-sass), [postcss-loader](https://www.npmjs.com/package/postcss-loader), [autoprefixer](https://www.npmjs.com/package/autoprefixer), [postcss-calc](https://www.npmjs.com/package/postcss-calc) and [fibers](https://www.npmjs.com/package/fibers).
+Make sure you install [style-loader](https://www.npmjs.com/package/style-loader), [sass-loader](https://www.npmjs.com/package/sass-loader), [node-sass](https://www.npmjs.com/package/node-sass), [dart-sass](https://www.npmjs.com/package/dart-sass), [postcss-loader](https://www.npmjs.com/package/postcss-loader), [autoprefixer](https://www.npmjs.com/package/autoprefixer) and [postcss-calc](https://www.npmjs.com/package/postcss-calc).
 
 ```scss
 // assuming ./sass/kendo-theme.scss
@@ -108,8 +108,7 @@ module.exports = {
                             implementation: require('node-sass'),
                             // implementation: require('dart-sass'),
                             sassOptions: {
-                                precision: 10,
-                                // fiber: require('fibers')
+                                precision: 10
                             }
                         }
                     }
