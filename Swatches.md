@@ -13,9 +13,7 @@ Each swatch is placed in a separate JSON config file in `packages/<THEME_NAME>/l
 
 ### Compiling existing swatches
 
-1. From the root of the repository run:
-
-    `npm run sass:swatches`
+1. From the root of the repository run `npm run sass:swatches`
 
 1. Include one of the compiled CSS swatch files(`packages/<THEME_NAME>/dist/SWATCH_NAME.css`) in your project.
 
