@@ -19,7 +19,7 @@ Each swatch is placed in a separate JSON config file in `packages/<THEME_NAME>/l
 
 ### Creating new swatches
 
-1. Create a `<THEME_NAME>-<SWATCH_NAME>.json` file in the `packages/<THEME_NAME>/lib/swatches` folder.
+1. Create a new `<THEME_NAME>-<SWATCH_NAME>.json` file in the `packages/<THEME_NAME>/lib/swatches` folder.
 1. Follow the already existing `(<THEME_NAME>-main.json` schema for customizing the variables- e.g [default-main.json](https://github.com/telerik/kendo-themes/blob/develop/packages/default/lib/swatches/default-main.json) swatch
 1. Run `npm run sass:swatches` task from the root of the repository.
 1. Include one of the compiled CSS swatch files(`packages/<THEME_NAME>/dist/SWATCH_NAME.css`) in your project.
