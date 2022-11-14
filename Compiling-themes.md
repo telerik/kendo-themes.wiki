@@ -6,20 +6,25 @@ Due to the complexity of the themes, we rely on [postcss], [autoprefixer] and [p
 
 The following setup will generate `./dist/kendo-theme.css` from source `./sass/kendo-theme.scss`.
 
-Please note:
-* we are including `/dist/all.scss`, which is a flattened single-file version of the theme for faster compilation.
-* prefixes will be generated for browsers having at least 10% market share.
-* `sassOptions.precision` setting has no effect when using dart-sass.
-* make sure you install [gulp], [gulp-sass], [node-sass], [dart-sass], [sass-embedded], [gulp-postcss], [autoprefixer] and [postcss-calc].
-* there is different setup for `gulp-sass`@4.x.x and `gulp-sass`@5.x.x
-* the name of the package `dart-sass` has changed to `sass`
+### Compile the Themes
 
-```scss
-// assuming ./sass/kendo-theme.scss
-@import "~@progress/kendo-theme-default/dist/all.scss";
-```
+The steps below explain the process of manually compiling the Kendo Themes.
 
-```js
+1. Create a `scss` file (`<FILE_NAME.scss>`) in your application in an appropriate location. 
+1. Add `@import "~@progress/kendo-theme-default/dist/all.scss";` in the `<FILE_NAME>.scss` file.
+1. Install the node Kendo Theme package (`npm i --save-dev @progress/kendo-theme-default`).
+1. Install [gulp], [gulp-sass], [node-sass], [dart-sass], [sass-embedded], [gulp-postcss], [autoprefixer], and [postcss-calc].
+1. Open the `package.json` file in your web application and inspect the version of `gulp-sass`.
+1. Open the `gulpfile.js` file and replace the content with the [gulpfile.js Content](#gulpfilejs-content).
+1. Based on the `gulp-sass` version (Step 5) delete/comment the parts of the `gulpfile.js` content for the irrelevant `gulp-sass` version. 
+1. Set the value of `gulp.src()` function to the location of the `<FILE_NAME>.scss` file (Step 1).
+1. Run the `gulp sass` CLI command.
+
+#### gulpfile.js Content
+
+````js
+const path = require('path');
+const fs = require('fs');
 const gulp = require('gulp');
 const postcss = require("gulp-postcss");
 const autoprefixer = require("autoprefixer");
@@ -32,7 +37,7 @@ sass.compiler = require('node-sass'); // use node-sass
 // sass.compiler = require('sass-embedded'); // use sass-embedded
 
 // with gulp-sass 5
-const sass = require('gulp-sass')(require('node-sass'); // use node-sass
+const sass = require('gulp-sass')(require('node-sass')); // use node-sass
 // const sass = require('gulp-sass')(require('sass'); // use dart-sass
 // const sass = require('gulp-sass')(require('sass-embedded'); // use sass-embedded
 
@@ -86,7 +91,32 @@ gulp.task('sass', function() {
         .pipe(postcss(postcssPlugins))
         .pipe(gulp.dest('./dist'));
 });
-```
+````
+
+#### Sample Content of the package.json file
+
+````js
+  "devDependencies": {
+    "@progress/kendo-theme-default": "^5.11.0",
+    "autoprefixer": "^10.4.13",
+    "gulp": "^4.0.2",
+    "gulp-postcss": "^9.0.1",
+    "gulp-sass": "^5.1.0",
+    "node-sass": "^7.0.3",
+    "postcss-calc": "^8.2.4",
+    "sass": "^1.56.0",
+    "sass-embedded": "^1.55.0"
+  }
+````
+
+### Notes
+
+* We are including `/dist/all.scss`, which is a flattened single-file version of the theme for faster compilation.
+* Prefixes will be generated for browsers having at least 10% market share.
+* The `sassOptions.precision` setting has no effect when using dart-sass.
+* there is different setup for `gulp-sass`@4.x.x and `gulp-sass`@5.x.x
+* The name of the package `dart-sass` has changed to `sass`
+
 
 ## Using webpack
 
