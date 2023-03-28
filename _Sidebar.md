@@ -14,7 +14,6 @@
 * [[Commit Message Guidelines]]
 * [[Front-End Workflow]]
 * [[Swatches]]
-* [[Font Icons]]
 * [[Layout and Theme CSS Properties list]]
 * [[Opening a new issue or PR]]
 
