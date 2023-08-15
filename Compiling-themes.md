@@ -16,7 +16,7 @@ Please note:
 
 ```scss
 // assuming ./sass/kendo-theme.scss
-@import "~@progress/kendo-theme-default/dist/all.scss";
+@import "@progress/kendo-theme-default/dist/all.scss";
 ```
 
 ```js
@@ -37,26 +37,6 @@ const sass = require('gulp-sass')(require('node-sass'); // use node-sass
 // const sass = require('gulp-sass')(require('sass-embedded'); // use sass-embedded
 
 
-// An importer that redirects relative URLs starting with "~" to
-// `node_modules`.
-function packageImporter(url) {
-
-    // If the doesn't start with ~, return it as is.
-    if (!url.startsWith('~')) {
-        return null;
-    }
-
-    const nodeModules = path.resolve('./node_modules');
-
-    // Create a new url to the correct location
-    const file = path.resolve(
-        nodeModules,
-        url.slice(1)
-    );
-
-    return { file };
-}
-
 const postcssPlugins = [
     calc({
         precision: 10
@@ -65,11 +45,13 @@ const postcssPlugins = [
         overrideBrowserslist: [ '> 10%' ]
     })
 ];
+
 const sassOptions = {
     precision: 10,
     outputStyle: 'expanded',
-    importer: [packageImporter]
+    includePaths: 'node_modules'
 };
+
 
 // Using gulp-sass 4
 gulp.task('sass', function() {
@@ -94,7 +76,7 @@ Make sure you install [style-loader], [sass-loader], [node-sass], [dart-sass], [
 
 ```scss
 // assuming ./sass/kendo-theme.scss
-@import "~@progress/kendo-theme-default/dist/all.scss";
+@import "@progress/kendo-theme-default/dist/all.scss";
 ```
 
 ```js
