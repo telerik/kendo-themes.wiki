@@ -94,11 +94,13 @@ module.exports = {
                     {
                         loader: 'postcss-loader',
                         options: {
-                            precision: 10,
-                            plugins: [
-                                require('autoprefixer')(),
-                                require('postcss-calc')()
-                            ]
+                            postcssOptions: {
+                                precision: 10,
+                                plugins: [
+                                    require('autoprefixer')(),
+                                    require('postcss-calc')()
+                                ]
+                            }
                         }
                     },
                     // Compiles Sass to CSS
