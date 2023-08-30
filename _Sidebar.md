@@ -21,3 +21,12 @@
 ## Knowledge Base
 
 * [[Change the Switch Layout]]
+
+## Workflows
+
+* [[Development Life Cycle]]
+* [[Issues]]
+* [[Main workflow]]
+* [[Tests]]
+* [[Communication]]
+* [[Design]]
