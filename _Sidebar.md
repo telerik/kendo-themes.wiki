@@ -25,3 +25,6 @@
 ## Release
 
 * [[Dev]]
+* [[Stable]]
+* [[Changelog]]
+* [[CDN]]
