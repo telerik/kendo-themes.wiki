@@ -22,6 +22,20 @@
 
 * [[Change the Switch Layout]]
 
+
+
+## Development
+* [[Basics]]
+* [[Main workflow]]
+* [[Visual Tests]]
+* [[Code Styleguide2]]
+
+
+## Workflows
+
+* [[Development Life Cycle]]
+* [[Design]]
+
 ## Release
 
 * [[Dev]]
