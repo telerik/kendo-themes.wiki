@@ -1,6 +1,6 @@
 This article describes the main steps which are taken to complete a theme-related task.
 
-# The procedure
+## The procedure
 1. When start working on a Front-End task, change its status is the FE board to "In progress".
 
 2. Create a [feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). Make sure to push your feature branch and open a [draft PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests). The [front-end team](https://github.com/orgs/telerik/teams/kendo-front-end) will be automatically assigned as a reviewer.
