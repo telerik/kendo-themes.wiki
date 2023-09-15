@@ -1,5 +1,4 @@
 ## Workflows
-* [[Development Life Cycle]]
 * [[Design]]
 
 ## Development
