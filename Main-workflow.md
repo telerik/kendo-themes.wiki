@@ -3,7 +3,7 @@ This article describes the main steps which are taken to complete a theme-relate
 ## The procedure
 1. When start working on a Front-End task, change its status is the FE board to "In progress".
 
-2. Create a [feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). Make sure to push your feature branch and open a [draft PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests). The [front-end team](https://github.com/orgs/telerik/teams/kendo-front-end) will be automatically assigned as a reviewer.
+2. Create a [feature branch](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches). Make sure to push your feature branch, open a [draft PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests#draft-pull-requests) and assign yourself. The [front-end team](https://github.com/orgs/telerik/teams/kendo-front-end) will be automatically assigned as a reviewer.
 
 3. Develop / style away! Once ready, arrange your commits. We usually squash commits and leave a single commit per [type](https://github.com/telerik/kendo-themes/wiki/Commit-Message-Guidelines#type): docs, feat, test etc. 
 
