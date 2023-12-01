@@ -4,7 +4,7 @@ This article describes how to setup the repo for work and its structure.
 In order to setup the repo for work, the following steps should be followed:
 1. Download and install (globally) the latest version of [node.js](https://nodejs.org/en/download).
 1. Clone the themes repo.
-1. Run `npm run setup` in the terminal.
+1. Run `npm ci` in the terminal.
 
 ## Available commands
 * To build all themes with node-sass, run `npm run sass`. To build a particular theme only, run `npm run sass --prefix packages/{theme}`.
