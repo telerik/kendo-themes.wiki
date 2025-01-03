@@ -7,8 +7,8 @@ In order to setup the repo for work, the following steps should be followed:
 1. Run `npm ci` in the terminal.
 
 ## Available commands
-* To build all themes with node-sass, run `npm run sass`. To build a particular theme only, run `npm run sass --prefix packages/{theme}`.
-* To build all swatches with node-sass, run npm run `sass:swatches`.
+* To build all themes with dart-sass, run `npm run sass`. To build a particular theme only, run `npm run sass --prefix packages/{theme}`.
+* To build all swatches with dart-sass, run npm run `sass:dist`.
 * To lint all themes, run `npm run stylelint`.
 
 Additional commands could be found in the [package.json](https://github.com/telerik/kendo-themes/blob/develop/package.json) and [gulpfile.js](https://github.com/telerik/kendo-themes/blob/develop/gulpfile.js) files.
