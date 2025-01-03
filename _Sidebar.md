@@ -4,6 +4,7 @@
 ## Development
 * [[Basics]]
 * [[Main workflow]]
+* [[Rendering]]
 * [[Visual Tests]]
 * [[Code Styleguide]]
 * [[Core Code Concepts]]
