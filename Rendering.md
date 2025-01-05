@@ -1,18 +1,14 @@
-This article contains information and guidelines for the components Rendering in the kendo-themes repository.
+This article contains information and guidelines for kendo components rendering in the kendo-themes repository.
 
 ## In This Article
 
 * [Overview](#overview)
-* [Component Blocks](#component-blocks)
     * [Specs](#specs)
     * [Templates](#templates)
     * [Tests](#tests)
 * [Contribution Guidelines](#contribution-guidelines)
 
 ## Overview
-The component rendering guidelines in the kendo-themes repository ensures consistency, maintainability, and clarity in how Kendo components are rendered and tested. These guidelines cover specs, templates, and tests, which collectively define and validate the rendering process.
-
-## Component Blocks
 The rendering of each Kendo Component is defined in the `/packages/html/{component}` folders through specs, templates, and tests. The layout of each component folder is as follows:
 ```
 ├── templates/
@@ -33,15 +29,21 @@ The main purpose of the tests is to utilize the specs and templates in different
 
 ## Contribution Guidelines
 
-When creating or maintaining templates in the kendo-themes repository, follow these guidelines to ensure consistency and simplicity:
+When creating **Templates** for rendering tests in the `kendo-themes` repository, follow these guidelines to ensure quality and consistency:
 
-1. **Realistic Initialization:**
-Templates should reflect scenarios that are achievable using the actual suites' component initialization. Avoid introducing states or configurations that cannot be replicated in the suite's component.
+1. **Realistic and Applicable Templates:**
+   - Ensure templates reflect scenarios that are achievable using the actual suites' component initialization.
+   - Avoid introducing states or configurations that cannot be replicated in the suite's component.
 
 2. **Keep It Simple and Specific:**
-Templates should be straightforward, focused on a single purpose, and designed to test one specific example or scenario. Avoid overcomplicating templates with multiple test cases.
+   - Templates should be straightforward, focused on a single purpose, and designed to test one specific example or scenario.
+   - Avoid overcomplicating templates with multiple test cases inside them.
 
 3. **Consistency in Data and Configuration:**
-If templates involve data or configuration items, ensure that these elements remain consistent across all templates. This enhances simplicity and improves readability.
+   - Use consistent data and item configuration across templates to enhance simplicity and maintainability.
+   - Standardize naming conventions and properties to avoid confusion.
 
-By adhering to these guidelines, templates will remain clear, maintainable, and effective for testing.
+4. **Debug and Validate Template Output:**
+   - Ensure that templates provide valid and valuable rendering content for the test scenarios they cover.
+   - Debug the output HTML of the template to confirm it renders as intended.
+
