@@ -39,3 +39,7 @@ The script also uses custom logic for checking focus indicator contrast, which A
 - Disabled elements are not required to meet focus contrast requirements
 - Some elements and pages are excluded due to known issues or limitations in axe-core or the components themselves
 
+# Exclusions
+To exclude an element or a whole HTML page from the contrast test, add it to the respective array:
+- If an element has a failing focus indicator contrast ratio requirement and this is intended, add the element selector to `EXCLUDED_ELEMENTS_FOCUS`
+- If a test page has a failing text contrast ratio requirement and this is intended, add the HTML page to `EXCLUDED_PAGES_TEXT`
