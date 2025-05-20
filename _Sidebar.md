@@ -6,6 +6,7 @@
 * [[Main workflow]]
 * [[Rendering]]
 * [[Visual Tests]]
+* [[Testing contrast of KendoUI components]]
 * [[Code Styleguide]]
 * [[Core Code Concepts]]
 * [[Commit Message Guidelines]]
